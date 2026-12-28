@@ -1,0 +1,1110 @@
+﻿Query ID,Expected Crop,Query,Rank,Chunk ID,Retrieved Crop,Topic,Source,Source PDF Page,Cosine Distance,Retrieved Text
+Q01,Tomato,What are the common diseases affecting tomato plants?,1,TOMATO_014,Tomato,Disease Management,ICAR Kharif Agro-Advisory 2025,152,0.3323950171470642,"Disease Management
+- Early blight and fruit rot are identified as tomato diseases.
+- The source describes copper oxychloride and Metalaxyl + Mancozeb treatments."
+Q01,Tomato,What are the common diseases affecting tomato plants?,2,TOMATO_015,Tomato,Pest Management,ICAR Kharif Agro-Advisory 2025,152,0.4323822855949402,"Pest Management
+- Fruit and shoot borers are mentioned as pests affecting tomato and other vegetable crops.
+- Biological control agents and pheromone traps are included in the advisory."
+Q01,Tomato,What are the common diseases affecting tomato plants?,3,TOMATO_009,Tomato,Integrated Pest and Disease Management,ICAR Kharif Agro-Advisory 2025,132,0.46723711490631104,"Diseases and Pest Management
+- Diseases mentioned: anthracnose, powdery mildew, Alternaria leaf spot and murda complex.
+- Pests mentioned: thrips, mites and whiteflies.
+- Integrated pest management and sticky traps are described."
+Q01,Tomato,What are the common diseases affecting tomato plants?,4,TOMATO_029,Tomato,Disease Management,ICAR Kharif Agro-Advisory 2025,267,0.5284996032714844,"Disease Management
+- Late blight, bacterial wilt and fungal wilt are mentioned.
+- The source describes chemical treatments for disease management; these require verification before farmer-facing use."
+Q01,Tomato,What are the common diseases affecting tomato plants?,5,TOMATO_017,Tomato,Varieties,ICAR Kharif Agro-Advisory 2025,152,0.52960604429245,"Variety Selection
+- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended in the source."
+Q02,Tomato,How can farmers control pests in tomato cultivation?,1,TOMATO_015,Tomato,Pest Management,ICAR Kharif Agro-Advisory 2025,152,0.23706257343292236,"Pest Management
+- Fruit and shoot borers are mentioned as pests affecting tomato and other vegetable crops.
+- Biological control agents and pheromone traps are included in the advisory."
+Q02,Tomato,How can farmers control pests in tomato cultivation?,2,TOMATO_014,Tomato,Disease Management,ICAR Kharif Agro-Advisory 2025,152,0.4904179573059082,"Disease Management
+- Early blight and fruit rot are identified as tomato diseases.
+- The source describes copper oxychloride and Metalaxyl + Mancozeb treatments."
+Q02,Tomato,How can farmers control pests in tomato cultivation?,3,TOMATO_009,Tomato,Integrated Pest and Disease Management,ICAR Kharif Agro-Advisory 2025,132,0.4977710247039795,"Diseases and Pest Management
+- Diseases mentioned: anthracnose, powdery mildew, Alternaria leaf spot and murda complex.
+- Pests mentioned: thrips, mites and whiteflies.
+- Integrated pest management and sticky traps are described."
+Q02,Tomato,How can farmers control pests in tomato cultivation?,4,TOMATO_021,Tomato,Crop Maintenance,ICAR Kharif Agro-Advisory 2025,198,0.5061980485916138,"Crop Maintenance
+- Polyhouse cultivation is suggested during peak monsoon to protect tomato plants from rain damage.
+- Perform manual weeding and earthing up.
+- Provide staking at 25–30 days after transplanting."
+Q02,Tomato,How can farmers control pests in tomato cultivation?,5,TOMATO_017,Tomato,Varieties,ICAR Kharif Agro-Advisory 2025,152,0.5484375357627869,"Variety Selection
+- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended in the source."
+Q03,Tomato,What irrigation practices are recommended for tomato crops?,1,TOMATO_021,Tomato,Crop Maintenance,ICAR Kharif Agro-Advisory 2025,198,0.3895424008369446,"Crop Maintenance
+- Polyhouse cultivation is suggested during peak monsoon to protect tomato plants from rain damage.
+- Perform manual weeding and earthing up.
+- Provide staking at 25–30 days after transplanting."
+Q03,Tomato,What irrigation practices are recommended for tomato crops?,2,TOMATO_001,Tomato,Irrigation and Water Management,ICAR Kharif Agro-Advisory 2025,91,0.40821707248687744,Drip irrigation with mulching should be used for better crop management and conservation of water.
+Q03,Tomato,What irrigation practices are recommended for tomato crops?,3,TOMATO_017,Tomato,Varieties,ICAR Kharif Agro-Advisory 2025,152,0.43835318088531494,"Variety Selection
+- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended in the source."
+Q03,Tomato,What irrigation practices are recommended for tomato crops?,4,TOMATO_027,Tomato,Irrigation and Water Management,ICAR Kharif Agro-Advisory 2025,267,0.46420007944107056,"Irrigation
+- The source recommends 4 cm of water every 18–20 days through surface irrigation."
+Q03,Tomato,What irrigation practices are recommended for tomato crops?,5,TOMATO_030,Tomato,Variety Selection and Transplanting,ICAR Kharif Agro-Advisory 2025,59,0.49172890186309814,"Seedling and Transplanting Management:
+- Transplant 25–30-day-old tomato seedlings.
+- The source mentions treating seedlings before transplanting.
+- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended."
+Q04,Tomato,What nutrient management practices are suitable for tomato cultivation?,1,TOMATO_012,Tomato,Nutrient Management,ICAR Kharif Agro-Advisory 2025,132,0.43378162384033203,"Nutrient Management
+- The source provides separate NPK recommendations for hybrids and varieties. Refer to the original advisory for the stated quantities and local applicability."
+Q04,Tomato,What nutrient management practices are suitable for tomato cultivation?,2,TOMATO_026,Tomato,Nutrient Management,ICAR Kharif Agro-Advisory 2025,267,0.4528632164001465,"Nutrient Management
+- The source describes basal application of farmyard manure, phosphorus and potassium.
+- Nitrogen is applied partly during transplanting and the remainder as top dressing."
+Q04,Tomato,What nutrient management practices are suitable for tomato cultivation?,3,TOMATO_021,Tomato,Crop Maintenance,ICAR Kharif Agro-Advisory 2025,198,0.47862809896469116,"Crop Maintenance
+- Polyhouse cultivation is suggested during peak monsoon to protect tomato plants from rain damage.
+- Perform manual weeding and earthing up.
+- Provide staking at 25–30 days after transplanting."
+Q04,Tomato,What nutrient management practices are suitable for tomato cultivation?,4,TOMATO_014,Tomato,Disease Management,ICAR Kharif Agro-Advisory 2025,152,0.48475444316864014,"Disease Management
+- Early blight and fruit rot are identified as tomato diseases.
+- The source describes copper oxychloride and Metalaxyl + Mancozeb treatments."
+Q04,Tomato,What nutrient management practices are suitable for tomato cultivation?,5,TOMATO_015,Tomato,Pest Management,ICAR Kharif Agro-Advisory 2025,152,0.5034339427947998,"Pest Management
+- Fruit and shoot borers are mentioned as pests affecting tomato and other vegetable crops.
+- Biological control agents and pheromone traps are included in the advisory."
+Q05,Tomato,What are the recommended harvesting practices for tomatoes?,1,TOMATO_017,Tomato,Varieties,ICAR Kharif Agro-Advisory 2025,152,0.43385910987854004,"Variety Selection
+- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended in the source."
+Q05,Tomato,What are the recommended harvesting practices for tomatoes?,2,TOMATO_021,Tomato,Crop Maintenance,ICAR Kharif Agro-Advisory 2025,198,0.43733227252960205,"Crop Maintenance
+- Polyhouse cultivation is suggested during peak monsoon to protect tomato plants from rain damage.
+- Perform manual weeding and earthing up.
+- Provide staking at 25–30 days after transplanting."
+Q05,Tomato,What are the recommended harvesting practices for tomatoes?,3,TOMATO_030,Tomato,Variety Selection and Transplanting,ICAR Kharif Agro-Advisory 2025,59,0.46009284257888794,"Seedling and Transplanting Management:
+- Transplant 25–30-day-old tomato seedlings.
+- The source mentions treating seedlings before transplanting.
+- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended."
+Q05,Tomato,What are the recommended harvesting practices for tomatoes?,4,TOMATO_016,Tomato,Nursery and Transplanting,ICAR Kharif Agro-Advisory 2025,152,0.48151981830596924,"Transplanting
+- Transplant 25–30-day-old tomato seedlings.
+- The source mentions seedling treatment before transplanting."
+Q05,Tomato,What are the recommended harvesting practices for tomatoes?,5,TOMATO_015,Tomato,Pest Management,ICAR Kharif Agro-Advisory 2025,152,0.4891589283943176,"Pest Management
+- Fruit and shoot borers are mentioned as pests affecting tomato and other vegetable crops.
+- Biological control agents and pheromone traps are included in the advisory."
+Q06,Potato,What soil conditions are suitable for potato cultivation?,1,POTATO_003,Potato,Soil Requirements,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",86,0.2622625231742859,"Potatoes are grown on a wide range of soils varying from sands to
+clay loams preferring well drained soils with a neutral pH (5.5- 7.5)
+and low salinity. Potatoes are prone to common scab if grown in high
+pH soils. Managing proper soil structure, moisture and temperature is
+important for good crop cultivation practices. Role of soil in plant growth and productivity
+Soil particularly its physical component is important for carrying out
+good cultivation practices as it affects crop at every stage of growth
+and development and harvesting. Main aim of crop management is to
+harvest maximum sustainable productivity in long run by maintaining
+soil health. Decision on crop rotation, water management, minimum
+required mechanical operations and utilization of crop residue and
+organic matter is the key for maintaining better soil physical structure
+in potato cultivation. Good soil structure enhances aeration, root
+penetration, water holding capacity, drainage and microbial activity. This is very significant aspect for faster emergence, crop growth,
+prolonged canopy cover, tuber development and bulking with
+minimum deformities, efficient harvesting and ultimately higher
+marketable productivity. Tuber shape and size is affected by soil
+physical conditions. An ideal potato soil should be well structured, with
+good drainage to allow proper root aeration and tuber development
+with minimal root disease infestation. Soil compaction
+Soil compaction is reduction in soil pore volume and increase in bulk
+density. Soil compaction is usually caused by pressure on soil greater
+than the soil structure can stand. Pressure exerted by machines decreases
+pore space as the air or water is squeezed out. Soil compaction leads to
+formation of clearly distinct compacted layer of 20-100 mm thickness
+normally below the ploughing depth. Compaction of soil may reduce
+crop growth, root development and tuber yield. Reduction in root
+5. Suitable Soils for
+Potato Cultivation
+density and depth leads to inefficient water utilization from soil which
+increases the requirement for frequent irrigation. Soil compaction
+reduces amount of pores, especially large pores. This affects water
+holding capacity and infiltration rate, thus compact soils are more prone
+to water logging and risks of tuber rot diseases due to unseasonal rains. Tuber deformities and secondary growth may increase in compacted
+soils as a result of changing soil moisture conditions."
+Q06,Potato,What soil conditions are suitable for potato cultivation?,2,POTATO_019,Potato,Potato-Based Crop Module,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",95,0.31409043073654175,"Suitable regions
+Areas should have low aphid population period at least for 75 days
+from planting. Site should be free from soil borne pathogens and pests
+like wart, nematode, bacterial wilt, black scurf and common scab etc. North-western hills, north-western plain, north-central plains and
+north-eastern plains are suitable for potato seed production. Crop rotation
+Potato crop should be cultivated in alternate years in same field and
+green manuring should essentially be a part of crop rotation for disease
+free seed production. Do not cultivate crops like tomato, brinjal, chilli,
+capsicum, okra and cucurbits etc in the same field as they are common
+host for some of the viral, fungal and bacterial diseases. Region specific
+cropping systems may be developed for seed potato crop by keeping
+these points and timely planting of potato crop in view. Planting time
+Timely planting of seed crop is important to give sufficient growth
+period and to avoid critical period of vectors in later phase of crop. Seed potato is cultivated mainly during summer (March-October) in
+hills and autumn (October-March) in plains. Optimum planting time
+is when maximum day temperature is below 32°C and low night
+temperatures (<20°C) occur during tuberisation which is about 25-30
+days after planting. Better growth, tuber initiation and bulking take
+place in between 15-25°C. Hence planting time is so adjusted that
+tuber initiation and development coincides with night temperatures
+less than 20°C and day temperature remains below 30°C and available
+growing period is more than 70 days. In hills, March and April has
+optimum time for planting of the crop depending upon altitude
+and available soil moisture as majority of crop is rain fed. In plains,
+optimum planting time for Punjab is 5-15 October, for Haryana and
+Western Uttar Pradesh is 15-25 October and for Eastern Uttar Pradesh
+and Bihar is 25 October-05 November. Plant nutrition
+Moderate nutrition is provided to seed potato crop to avoid masking
+effect in leaves as detection and roguing of virus and other disease
+affected plants is critical activity during crop season. Another objective
+is to get maximum seed size tuber yield at harvest. Recommended
+macro-nutrient dose for seed potato production is 120 N: 100 P2O5: 100
+K2O kg/ha for hills and 175 N: 80 P2O5: 100 K2O kg/ha for plains."
+Q06,Potato,What soil conditions are suitable for potato cultivation?,3,POTATO_004,Potato,Soil Requirements,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",86,0.3225867748260498,"Restricted early
+root growth can decrease nutrient uptake, leaf and tuber concentrations
+of macro and micro-elements. Mechanical and agronomic methods
+are used for reducing soil compaction. Among mechanical means,
+sub-soiling is best non-inverse tillage for loosening the soil. To reduce
+wet period of soil and risk of compaction an efficient drainage system
+should be developed on a farm. All cultivation equipment causes soil
+compaction so the soil must have optimum soil moisture for seed bed
+preparation, planting and other for mechanical activities. Inclusion
+of deep rooted crops like sowing green manure crop viz., Sesbania
+aculeata before potato crop improves soil structure. Soil organic carbon
+should be improved by way of crop residue incorporation, cover crops,
+application of farm yard manure and livestock slurry. Soil moisture
+Potato crop is very sensitive to water stress and requires high soil
+moisture availability. It is also more sensitive to fluctuations in soil
+water for better yields and good quality. Fluctuations in soil moisture
+between irrigations should be less. Relatively shallow (usually not
+more than 60 cm deep) and fibrous root system of potato plants
+limits their capacity to extract water from deep soil thus making them
+sensitive to drought. Soil moisture affects pre-plant, post-plant tillage
+operations. Maintaining proper soil moisture content is important
+for seed bed preparation with a proper tilth, emergence and growth
+of crop, inter-cultural operations and harvesting of crop with greater
+tuber exposure and minimum damages. Soil moisture of 70-80% field
+capacity (FC) is considered ideal for most soils. From planting to pre-
+emergence soil moisture in top 30 cm of soil should be maintained at
+65- 80% FC. High soil moisture lowers soil aeration which may support
+several pathogens, most notably bacterial soft rot or black leg (Erwinia
+carotovora) and stem and stolon canker (Rhizoctonia solani). Excess
+moisture will decrease tuber respiration thereby putting them under
+metabolic stress due to anoxia. Under excess soil moisture conditions
+soil population of Verticillium alboatrum will increase and cause early
+dying of plants in mid-season. Soil temperature
+Soil temperatures affect emergence, root and stolon formation, tuber
+initiation and bulking significantly. Sprout development in planted
+seed tubers depends on soil temperature. Maximum elongation of
+sprouts occurs at about 18-24°C."
+Q06,Potato,What soil conditions are suitable for potato cultivation?,4,POTATO_012,Potato,Potato-Based Crop Module,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",95,0.34390687942504883,"In this segment specific information and concepts of selecting a variety,
+cultivation of potato crop for different purposes, agro-technologies,
+harvest and post-harvest handling in major potato growing zone of the
+country is discussed. Step by step potato cultivation has been explained
+in simple language and potato growers can overcome major hurdles
+of GAP by following these packages and practices. This information
+would help them in cultivating potato crop for its specific utilization
+at assured destinations, improving and achieving sustainable yields
+along with quality and safe handling of the produce. Ecological zones and varietal requirements
+India has diverse soil types and agro-climatic conditions. Successful
+potato cultivation requires maximum and minimum temperatures
+of 32°C and 15°C with sunny days and cool nights. The optimum
+temperature for the growth of haulm is about 25 °C, whereas for rapid
+tuberization, moderate mean temperature (18-20°C) is beneficial. Minimum night temperature plays a crucial role in potatoes as
+tuberization is reduced at night temperatures above 20°C. Indian sub-
+tropical plains offer optimum conditions for potato cultivation, where
+86% of potatoes are grown during short winter days from October
+to February. Hills account for less than 6 per cent of total potato
+production where the crop is grown during long summer days from
+April to September/October. Plateau regions of south-eastern, central
+and peninsular India constitutes about 8 per cent area where potato is
+grown mainly as rainfed or irrigated winter crop. Based on the diverse
+soil, agro-climate and varietal requirements, potato growing areas in
+India can be divided into eight zones (Table-1). 8."
+Q06,Potato,What soil conditions are suitable for potato cultivation?,5,POTATO_066,Potato,Regional Potato Cultivation Practices,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",159,0.35395902395248413,"Annexure 2: Package of practices for potato cultivation in different regions
+A. Table Potato
+Table Potato
+Zone
+Major
+States
+Planting
+time
+Seed
+size (g)
+Spacing
+(cm)
+Nutrients
+FYM (t/ha)
+N-P-K (kg/
+ha)
+Harvesting
+Time
+North-
+western
+hills
+Jammu &
+Kashmir,
+HP and
+Uttarakhand
+Higher hills
+(1800- <2000
+m): March-
+June
+Lower hills
+(650-1800
+m):  June &
+February
+Foothills (<650
+m): October-
+November
+40-60
+60 X 20
+FYM: 20-25
+HP: 120:
+100:100;
+Jammu:
+120:60:120
+Kashmir:
+90:75:100 UK:
+Irrigated:
+120:100:100
+Un Irrigated-
+100:80:80
+Higher
+hills:
+September-
+October
+Lower hills:
+May- June
+Foothills:
+January-
+February
+North-
+eastern
+hills
+Assam,
+Meghalaya,
+Arunachal
+Pradesh,
+Manipur,
+Nagaland,
+Mizoram and
+Tripura
+Main crop:
+February
+Autumn crop:
+July-August
+40-50
+ 50- 60 X
+20-25
+FYM: 10-15
+125:120:60
+Main:
+June-July
+Autumn:
+Nov-Dec
+Southern
+hills
+Nilgiris in
+Tamil Nadu
+Summer crop:
+April- May
+Autumn
+crop: August-
+September
+Irrigated:
+January-
+February
+Plains/
+Low hills:
+October/
+November
+Summer:
+50-60
+Autumn:
+25-40
+Summer:
+60 X 20
+Autumn:
+45 X 20
+FYM: 20
+90:135:90
+Summer:
+August-
+September
+Autumn:
+December-
+January
+Irrigated:
+April-May
+Plains/Low
+hills:
+January-
+February
+North-
+western
+plains
+Punjab
+Early crop:
+September
+Main crop:
+October
+Spring crop:
+mid-January
+ 40-60
+60 X 20
+FYM: 15
+180-240: 80:
+120
+Early:
+November
+Main:
+February-
+March
+Spring:
+March-
+April
+Haryana
+Main crop:
+October
+Spring crop:
+mid-January
+40-60
+60 X 20
+FYM: 25
+125-150: 50-
+60:100
+Main:
+February-
+March
+Spring:
+March-
+April
+Parts of
+Jammu
+January-
+February
+35-45
+60 X 20
+FYM: 30
+160:100: 100
+April-May
+Rajasthan
+Main crop:
+October
+25-50
+60 X 20
+FYM: 25-30
+180:125:125
+January-
+February"
+Q07,Potato,How can farmers manage late blight in potato crops?,1,POTATO_050,Potato,Disease Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",138,0.34541165828704834,"Potato crop is affected by various diseases during vegetative growth,
+tuberization, harvesting and storage. Amongst them main diseases are
+caused by fungi, viruses, bacteria and phytoplasmas. As potato is a
+vegetative propagated crop, so seed tubers are subjected to large number
+of seed borne diseases which also persist in soil. A single control method
+is insufficient for effective disease management; therefore, appropriate
+integration of cultural, biological and chemical control methods is a
+sensible strategy. Adoption of integrated disease management helps
+in managing occurrence and spread of diseases. Specific symptoms of
+all important potato diseases have been described in Annexure 10-13
+for their easy identification. Disease wise control measures have been
+described below. Late Blight
+Late blight of potato is caused by Phytophthora infestans. This is the
+most important diseases of potato as average annual losses have
+been estimated to 15% of total production in the country. Specific
+temperature and humidity is required for initiation and disease
+build-up. Temperature requirements are different for fungus growth
+(16-20°C), spore production (18-22°C), spore germination (10-20°C)
+and for infection and disease development (7.2-26.6°C with optimum
+18±1°C). Spore germination and infection requires 100% humidity and
+spores get killed under low humidity. Normally susceptible cultivars
+are killed within 8-10 days after disease appearance. Late blight affects
+all plant parts especially stem, leaves and tubers. It appears on leaves
+as pale green, irregular spots which enlarge into large water soaked
+lesions. Use of disease free healthy seed for planting is very important. Remove
+infected tubers from seed and field and bury them in soil. Adoption of
+resistant varieties can control this disease to a good extent. For plains
+regions the recommended varieties are Kufri (K.) Badshah, K. Jyoti,
+K. Sutlej, K. Jawahar, K. Anand, K. Garima, K. Mohan, K. Himsona,
+13. Disease
+Management
+K. Chipsona 1, K. Chipsona 3 and K. Pukhraj, whereas for hills good
+cultivars are K. Girdhari, K. Himalini, K. Giriraj, K. Shailja (HP hills),
+K. Megha (Khasi hills), K. Swarna (Nilgiri hills) and K. Kanchan
+(Darjeeling and Sikkim hills). Cultural Practices includes selection of
+well drained soils, destruction of plant debris, high ridging."
+Q07,Potato,How can farmers manage late blight in potato crops?,2,POTATO_052,Potato,Disease Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",138,0.3807666301727295,"Lesions tend to enlarge during storage and
+affected tubers later become shrivelled. Symptoms of leaf spots due
+to P. exigua are large (1-2.5 cm) with broad alternate light and dark
+concentric zones. Affected tubers have grey to greenish black depressed
+lesions (up to 3 cm) on the surface. Leaf spots due to P. sorghina are
+characterized by pin head size spots, which may be oval, circular or
+irregular (not exceeding 4 mm). Infected tubers show grey large lesions
+(up to 1.7 cm). Disease free seed should be used in planting. Avoid the cultivation
+of solanaceous crops nearby potato fields. Removal and burning of
+haulms of the affected potato crop help in reducing spread of inoculums
+in the field. Balanced doses of fertilizers, especially nitrogen, spray of
+1.0% urea at 45 days crop growth and subsequent spray after 8-10 days
+may easily escape the severe onslaught of early blight and leaf spots. Fungicidal sprays of mancozeb (0.2%) or chlorothalonil 75% WP (0.2%)
+or propineb 70% WP (0.2%) or hexaconazole (0.04%) are effective in
+controlling early blight and other leaf spots. Black scurf
+Black scurf is caused by Rhizoctonia solani and is prevalent both in
+plains and hills. Infested tubers look shabby. The pathogen commonly
+affects the tubers, sprouts, stems and stolons. The fungus attacks young
+sprouts through epidermis and produces dark brown lesions. Elongated
+reddish brown lesions develop on stem at or below soil surface that
+may girdle the stem. When the girdling is complete the foliage curl
+and turn pinkish to purplish. Often aerial tubers are formed as a
+result of interference in starch translocation. The pathogen produces
+numerous hard, small, dark brown to black sclerotia on the surface of
+mature tubers towards the end of the season. These sclerotia when get
+deposited continuously, form a black encrustation on tuber surface. Optimum soil temperature for disease development is 18°C and for
+germination of sclerotia is 23°C. Healthy seed tubers for planting, green
+manuring with Sesbania spp., hot weather cultivation and crop rotation
+with brassica reduces its inoculum. Seed tubers should be treated with
+boric acid @ 3.0% for 30 minutes and dried before cold storage. At
+planting, pencycuron @ 0.25% may be sprayed on seed tubers for its
+effective control. Fusarium wilt and dry rot
+This disease caused by Fusarium spp. and it causes wilt under field
+condition and dry rot mainly at post-harvest stage."
+Q07,Potato,How can farmers manage late blight in potato crops?,3,POTATO_048,Potato,Pest Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",129,0.3824087381362915,"This problem is quite common in areas where
+potato crop is raised in heavy soils. PTM larvae damage crop foliage
+and also stems, exposed tubers in field and stored tubers particularly
+in country stores. Feeding tunnels are packed with black excretory
+pellets and larvae are inside these tunnels in infested tubers. Planting
+healthy seed tubers at a depth of 10 cm reduces its damage to a great
+extent. Fields should be ridged after 6 to 7 weeks of planting so that the
+tubers are buried at least 25 cm below soil surface. In areas where PTM
+population remains quite high and severe tuber damage is expected,
+ridging should be done twice so that the tubers are not exposed at any
+time for egg laying and infestation. Timely and adequate irrigations
+minimize soil cracking and thereby reduces the risk of tuber exposure
+to PTM attack or their egg laying. Pheromone traps should be placed
+in the field @ 20 traps/ha for mass trapping. Collect the leftover tubers
+after harvesting and also remove volunteer plants. All the plant debris
+including weeds belonging to solanaceae family should be collected
+and destroyed. Harvested tubers must be removed from the field as
+early as possible and should not be left overnight in field. Healthy
+potatoes should be stored in cold stores or traditional stores. Tubers
+should be covered with 2-3 cm thick layers of chopped dried leaves of
+either Lantana, soapnut, neem, eucalyptus or eupatorium in country
+stores. Crops like tomato, tobacco, chillies and brinjal should not be
+grown in the vicinity of potato fields. NEMATODES
+Root-knot nematode (Meloidogynae incognita)
+Root-knot nematode infests roots and tubers of potato plants leading
+to hindrance in normal functions of nutrient and water uptake or
+translocation. Infested plants are dwarfed, chlorotic and have stunted
+foliage and poor root development. The galls on roots are small and
+often go unnoticed but tubers have warty growth or rough surface
+that reduces their market value. Management schedule include
+soil solarization, deep summer ploughing adjusting planting dates,
+growing trap plants like Tagetus spp., rotation with non-host crops like
+maize, wheat, millets etc, conservation of natural enemies (bacteria,
+fungi etc.) and need based application of nematicides. Movement of
+soil and water from infested fields to normal fields should also be
+avoided. Field should be kept weed free as root- knot nematodes have
+a wide host range."
+Q07,Potato,How can farmers manage late blight in potato crops?,4,POTATO_019,Potato,Potato-Based Crop Module,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",95,0.38708269596099854,"Suitable regions
+Areas should have low aphid population period at least for 75 days
+from planting. Site should be free from soil borne pathogens and pests
+like wart, nematode, bacterial wilt, black scurf and common scab etc. North-western hills, north-western plain, north-central plains and
+north-eastern plains are suitable for potato seed production. Crop rotation
+Potato crop should be cultivated in alternate years in same field and
+green manuring should essentially be a part of crop rotation for disease
+free seed production. Do not cultivate crops like tomato, brinjal, chilli,
+capsicum, okra and cucurbits etc in the same field as they are common
+host for some of the viral, fungal and bacterial diseases. Region specific
+cropping systems may be developed for seed potato crop by keeping
+these points and timely planting of potato crop in view. Planting time
+Timely planting of seed crop is important to give sufficient growth
+period and to avoid critical period of vectors in later phase of crop. Seed potato is cultivated mainly during summer (March-October) in
+hills and autumn (October-March) in plains. Optimum planting time
+is when maximum day temperature is below 32°C and low night
+temperatures (<20°C) occur during tuberisation which is about 25-30
+days after planting. Better growth, tuber initiation and bulking take
+place in between 15-25°C. Hence planting time is so adjusted that
+tuber initiation and development coincides with night temperatures
+less than 20°C and day temperature remains below 30°C and available
+growing period is more than 70 days. In hills, March and April has
+optimum time for planting of the crop depending upon altitude
+and available soil moisture as majority of crop is rain fed. In plains,
+optimum planting time for Punjab is 5-15 October, for Haryana and
+Western Uttar Pradesh is 15-25 October and for Eastern Uttar Pradesh
+and Bihar is 25 October-05 November. Plant nutrition
+Moderate nutrition is provided to seed potato crop to avoid masking
+effect in leaves as detection and roguing of virus and other disease
+affected plants is critical activity during crop season. Another objective
+is to get maximum seed size tuber yield at harvest. Recommended
+macro-nutrient dose for seed potato production is 120 N: 100 P2O5: 100
+K2O kg/ha for hills and 175 N: 80 P2O5: 100 K2O kg/ha for plains."
+Q07,Potato,How can farmers manage late blight in potato crops?,5,POTATO_051,Potato,Disease Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",138,0.4136139154434204,"Scouting
+of field to identify primary infection followed by removal of infected
+plants after drenching them with recommended fungicides. Stopping
+irrigation when conditions become congenial for occurrence of late
+blight. Haulm cutting and its destruction at 80% disease severity. Ground keeper/bolter should be rouged out as early as possible. Prophylactic spray with contact fungicides like mancozeb 75% WP
+(0.2%) or chlorothalonil 75% WP (0.2%) or propineb 70% WP (0.2%)
+before closure of canopy. On appearance of the disease, spray the crop
+with fungicides like dimethomorph+ mancozeb or cymoxanil 8%+
+mancozeb 64% WP or fenamidone 10%+ mancozeb 50% WG @ 0.3%. Number of spray may be increased or decreased depending upon
+disease severity and weather conditions. Ensure thorough coverage of
+plants top to bottom with fungicides. Special attention should be given
+to lower leaves which need to be covered with fungicides. Do not wait
+or allow late blight to appear and establish in the field. Always use a
+sticker @ 0.1% for proper sticking and uniform spread of fungicides on
+leaf surface. Forecasting messages from ICAR-CPRI should be followed during
+crop season. JHULSACAST and INDO BLIGHTCAST software
+programs are available, which are being used for prediction of late
+blight appearance. Early blight and leaf spot
+Early blight is caused by Alternaria solani (Ell. & Mart.) Jones & Grout
+whereas leaf spots are caused by Phoma exigua Desm., Phoma sorghina
+Doerema, Doren & van Kest., Alternaria alternate (Fr.) Keissler, Cercospora
+solani-tuberosi Thir. Early blight occurs in all the potato growing
+regions of the country but it is common in central India, plateau of
+Bihar, Madhya Pradesh and Maharashtra. This disease is favoured by
+moderate temperature (17-25°C) and high humidity (75%). Intermittent
+dry and wet weather is more conducive for early blight. Pathogens can
+survive in soil and plant debris particularly in temperate climate. The
+symptoms of early blight appear on leaves and tubers. Small (1-2 mm),
+circular to oval, brown spots occur initially on the lower and older
+leaves. Later these lesions have tendency to become large and angular
+at later stage. Characteristic ‘target board’ concentric rings of raised
+and depressed necrotic tissue can be observed, often with a chlorotic
+halo surrounding the lesion. Tuber symptoms comprise brown, circular
+to irregular and depressed lesions with underneath flesh turning
+dry, brown and corky."
+Q08,Potato,What fertilizer management practices are recommended for potatoes?,1,POTATO_032,Potato,Nutrient Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",114,0.3328285217285156,"Up to half dose of nitrogen and full dose of other required nutrients can
+easily be saved with efficient use of available organic sources at farm. So, only optimal level of fertilizers is applied to potato crop. Within
+these products, with high nutrient use efficiency and slow nutrient
+release fertilizers should be preferred. Nitrogen (N)
+It is the most yield limiting nutrient in majority of potato growing soils. It is required in large amounts to maintain optimum shoot and tuber
+growth. Nitrogen has a great influence on crop growth, tuber yield and
+its quality. Potato plants having sufficient N have vigorous growth,
+increased leaf area index produce large tuber size as well as numbers. Sufficient N is needed in early stages to build up crop canopy and to
+enhance leaf area, thus giving longer period for tuber development
+during tuber bulking phase which is 40-60 days in plains. Ammonium
+sulphate containing 20% nitrogen in ammonical form and 24% sulphur
+is generally recommended in neutral soils as well as for production
+of processing potatoes. Neem coated urea (46.4% N) is generally
+advocated to apply at top dressing to avoid both leaching and sprout
+injury in early growth stage. Phosphorous (P)
+In potato, phosphoros application increases number of tubers, produces
+tubers of uniform size, boosts bulking and increases yield of tubers
+and hastens maturity. Application of P at optimum rates increases
+tuber starch and vitamin C content. Most common P fertilizers used
+in potato cultivation are single super phosphate (SSP) with 16% P2O5,
+di-ammonium phosphate (DAP) with 46% P2O5 and complex fertilizers
+(N : P : K). Proper placement of fertilizer has a great influence on
+phosphorous use efficiency and its application in furrows at planting
+time is better than broadcasting. Potassium (K)
+Potassium is the third yield limiting nutrient element in potato
+production. It imparts resistance against drought, frost and diseases. Its
+application activates number of enzymes involved in photosynthesis,
+carbohydrate metabolism and proteins and assists in translocation of
+carbohydrates from leaves to tubers. It also increases yield by increasing
+number and yield of large sized tubers, therefore, its management
+has special significance in processing potato production. Potassium
+chloride (60%) popularly known as muriate of potash (MOP) and
+potassium sulphate (approx. 50%) are main source of potassium."
+Q08,Potato,What fertilizer management practices are recommended for potatoes?,2,POTATO_029,Potato,Nutrient Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",114,0.35080593824386597,"Potato crop is shallow rooted as around 75% root mass is in the 15-20
+cm of top soil layer. It is a short duration (60-120 days) crop and is heavy
+feeder due to higher dry matter yield in terms of per unit area and time. Cropping sequence followed in the field also affects planning of crop
+nutrition. Environmental issues are becoming top priority at the global
+level. So, other crops in rotation, soil health data, duration and purpose
+of crop and available organic resources at farm should invariably
+be taken into consideration for calculating quantity of inorganic
+fertilizers required for the crop to achieve optimum marketable yields. Integrated nutrient management (INM) is essentially to be adopted
+by potato growers for smoother compliance of relevant GAP control
+points. Optimum nutrient doses for different regions and deficiency
+symptoms of major nutrients have been described in Annexure 2 and 3
+respectively for the benefit of potato growers. Soil health card
+Soil health card scheme is being implemented at national level by
+Department of Agriculture, Cooperation & Farmers Welfare, Ministry
+of Agriculture and Farmers Welfare, Government of India for the
+benefit of farmers. Potato growers should take advantage of this scheme
+where twelve parameters (pH, electrical conductivity, organic carbon,
+available nitrogen, phosphorous, potassium, sulphur, zinc, boron, iron,
+manganese and copper) are analysed and crop based recommendations
+for manures, fertilizers and soil amendments are provided. This card
+would be replaced after every three years for ascertaining probable
+changes in soil due to land use. Farmers can take advice from experts
+for carrying out the corrective measures in soil. Thus farmers will have
+a proper idea about nutrient status of their soil and they can follow
+balanced nutrient application after selecting suitable crops in potato
+based cropping system. Ultimately, there will be economy in manure
+and fertilizer use, crop yield will rise and environmental pollution
+will also be checked with sustainable use of recyclable farm resources. 9. Nutrient
+Management
+Please refer soil health card (https://soilhealth.dac.gov.in) for additional
+information on this topic. Also, farmers can analyse the soil and water
+samples from various laboratories across the country (Annexure 21)."
+Q08,Potato,What fertilizer management practices are recommended for potatoes?,3,POTATO_019,Potato,Potato-Based Crop Module,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",95,0.3635002374649048,"Suitable regions
+Areas should have low aphid population period at least for 75 days
+from planting. Site should be free from soil borne pathogens and pests
+like wart, nematode, bacterial wilt, black scurf and common scab etc. North-western hills, north-western plain, north-central plains and
+north-eastern plains are suitable for potato seed production. Crop rotation
+Potato crop should be cultivated in alternate years in same field and
+green manuring should essentially be a part of crop rotation for disease
+free seed production. Do not cultivate crops like tomato, brinjal, chilli,
+capsicum, okra and cucurbits etc in the same field as they are common
+host for some of the viral, fungal and bacterial diseases. Region specific
+cropping systems may be developed for seed potato crop by keeping
+these points and timely planting of potato crop in view. Planting time
+Timely planting of seed crop is important to give sufficient growth
+period and to avoid critical period of vectors in later phase of crop. Seed potato is cultivated mainly during summer (March-October) in
+hills and autumn (October-March) in plains. Optimum planting time
+is when maximum day temperature is below 32°C and low night
+temperatures (<20°C) occur during tuberisation which is about 25-30
+days after planting. Better growth, tuber initiation and bulking take
+place in between 15-25°C. Hence planting time is so adjusted that
+tuber initiation and development coincides with night temperatures
+less than 20°C and day temperature remains below 30°C and available
+growing period is more than 70 days. In hills, March and April has
+optimum time for planting of the crop depending upon altitude
+and available soil moisture as majority of crop is rain fed. In plains,
+optimum planting time for Punjab is 5-15 October, for Haryana and
+Western Uttar Pradesh is 15-25 October and for Eastern Uttar Pradesh
+and Bihar is 25 October-05 November. Plant nutrition
+Moderate nutrition is provided to seed potato crop to avoid masking
+effect in leaves as detection and roguing of virus and other disease
+affected plants is critical activity during crop season. Another objective
+is to get maximum seed size tuber yield at harvest. Recommended
+macro-nutrient dose for seed potato production is 120 N: 100 P2O5: 100
+K2O kg/ha for hills and 175 N: 80 P2O5: 100 K2O kg/ha for plains."
+Q08,Potato,What fertilizer management practices are recommended for potatoes?,4,POTATO_003,Potato,Soil Requirements,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",86,0.3694159984588623,"Potatoes are grown on a wide range of soils varying from sands to
+clay loams preferring well drained soils with a neutral pH (5.5- 7.5)
+and low salinity. Potatoes are prone to common scab if grown in high
+pH soils. Managing proper soil structure, moisture and temperature is
+important for good crop cultivation practices. Role of soil in plant growth and productivity
+Soil particularly its physical component is important for carrying out
+good cultivation practices as it affects crop at every stage of growth
+and development and harvesting. Main aim of crop management is to
+harvest maximum sustainable productivity in long run by maintaining
+soil health. Decision on crop rotation, water management, minimum
+required mechanical operations and utilization of crop residue and
+organic matter is the key for maintaining better soil physical structure
+in potato cultivation. Good soil structure enhances aeration, root
+penetration, water holding capacity, drainage and microbial activity. This is very significant aspect for faster emergence, crop growth,
+prolonged canopy cover, tuber development and bulking with
+minimum deformities, efficient harvesting and ultimately higher
+marketable productivity. Tuber shape and size is affected by soil
+physical conditions. An ideal potato soil should be well structured, with
+good drainage to allow proper root aeration and tuber development
+with minimal root disease infestation. Soil compaction
+Soil compaction is reduction in soil pore volume and increase in bulk
+density. Soil compaction is usually caused by pressure on soil greater
+than the soil structure can stand. Pressure exerted by machines decreases
+pore space as the air or water is squeezed out. Soil compaction leads to
+formation of clearly distinct compacted layer of 20-100 mm thickness
+normally below the ploughing depth. Compaction of soil may reduce
+crop growth, root development and tuber yield. Reduction in root
+5. Suitable Soils for
+Potato Cultivation
+density and depth leads to inefficient water utilization from soil which
+increases the requirement for frequent irrigation. Soil compaction
+reduces amount of pores, especially large pores. This affects water
+holding capacity and infiltration rate, thus compact soils are more prone
+to water logging and risks of tuber rot diseases due to unseasonal rains. Tuber deformities and secondary growth may increase in compacted
+soils as a result of changing soil moisture conditions."
+Q08,Potato,What fertilizer management practices are recommended for potatoes?,5,POTATO_031,Potato,Nutrient Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",114,0.38119834661483765,"Phosphate and potash fertilizers are invariably placed in
+bands near the seed tubers at planting. If soil data exhibit deficiency in
+case of micro-nutrients, then these should be applied as basal dose at
+planting time. If deficiency symptoms are visible during crop growth
+phase, then crop can be sprayed once or twice. Nutrient application is
+done in small doses with more frequency based upon crop requirement
+under fertigation. This helps to improve nutrient use efficiency (NUE)
+and reduce leaching losses. Green manure
+Green manuring crop should invariably be included in potato based
+cropping systems for improving soil productivity and disease/ pest
+control. This crop supplies organic matter as well as additional nitrogen,
+particularly if it is a legume crop. A leguminous crop producing
+10-20 tons of green manure per hectare adds about 60-100 kg N/ha. The increase in tuber yield is usually in order of 30-50 per cent. It also
+helps in reducing the incidence of soil-borne diseases like black scurf
+and common scab etc. So green manure crops like oat or bean in hills
+during early summer and sun hemp, dhaincha, cowpea and brassica
+etc. in plains during summer or rainy season is advised. Incorporate
+green manure crop in soil 6-7 weeks after its sowing and before potato
+planting for allowing it to decompose properly before planting of
+potato crop in coming season. Organic sources
+Application of well decomposed biogas slurry, farmyard manure,
+compost, vermi-compost and any safe organic source is beneficial for
+potato crop. Available crop residues of preceding crop should never
+be burnt as these are beneficial for soil fertility and productivity. These
+can either be used as fodder for cattle or in-situ incorporated into soil. Machines like combine harvester with attachment for cutting crop shoot
+into small pieces, tractor drawn reaper, reversible mould board plough,
+disc harrow and rotavator are available for safe in situ recycling of crop
+residue. Use of organics improves soil physical condition, soil fertility
+and water holding capacity of the soil. Inorganic fertilizers:
+High yielding potato genotypes require higher amount of macro,
+secondary and micro nutrients. However, as misconceived not all
+amount is to be given through the inorganic sources. Therefore, soil
+available nutrients and quantity available from organic sources is
+taken into consideration before computing inorganic fertilizer doses."
+Q09,Potato,How can weeds be controlled in potato fields?,1,POTATO_035,Potato,Weed Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",120,0.2350616455078125,"The main objective of weed management is to decrease weed intensity
+below the economic threshold level (ETL) with minimum damage to
+environment by incorporating all feasible ways in weed management
+for a given farming situation. Adopting optimum agronomic practices
+for rapid growth of potato plants, including crops in rotation which
+suppress the weeds, summer cultivation and combination of cultural
+and chemical methods of weed control are some of the practices which
+can be adopted to reduce weed infestation in potato crop. A brief list of
+all important weeds in potato crop is given in Annexure 8. Interaction of weeds and potato crop
+Weeds in potato compete for moisture, nutrients, space and light and
+also harbour several pests and diseases as alternate hosts. Potato crop
+is usually raised in wider geometry with liberal use of manures and
+fertilizers. Further, irrigations are frequent in plains and generally
+rains are heavy in hills during crop growth season. All these practices
+augment for early and faster growth of weeds even before the crop
+emerge out. The most critical period of crop-weed competition is 4-6
+weeks after planting. In hills, duration of 35-55 days after planting is
+crucial, while in plains period of 20-40 days after planting the most
+critical period. Potato plants tend to drop between ridges after 65-70
+days of planting as crop moves towards maturity and at this stage
+second flush of weeds come up. These weeds do not cause significant
+damage to tuber productivity but play a major role in increasing weed
+seed bank and cause hindrance in crop harvesting. Therefore, weeds
+in this stage have to be controlled for reducing the weed intensity for
+future crop. Methods of weed control in potato crop
+Decision of selecting a suitable method of weed control would depend
+upon severity of specific weeds, stage of weed growth, weather
+conditions and socio-economic condition of farm enterprise. These are
+mainly cultural, mechanical and chemical methods. 10. Weed
+Management
+Cultural weed control
+This component includes crop competition, planting date and
+plant population, companion cropping, crop rotations and fertility
+manipulation. Weeds are suppressed out specifically in initial phases
+of crop growth by way of crop competition through adoption of best
+crop production practices and making major components of crop
+growth in favour of potato crop."
+Q09,Potato,How can weeds be controlled in potato fields?,2,POTATO_036,Potato,Weed Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",120,0.28925788402557373,"It includes vigorous and faster growth
+of potato plants and having crop environment such that it always
+smothers weeds. The weeds emerging out under better crop canopy
+are generally frail and will not be much harmful to tuber productivity. The potato cultivars having vigorous and rapid growing habits may
+prove better competitors for weeds as they cover fields quickly and
+overwhelm these undesirable plants. Crop rotation may be done following at least two-year crop rotation
+in a particular field or having green manure crops like dhaincha,
+cowpea etc. for smothering weeds. Two-year crop rotation will assist
+in reducing weed seed bank in field, while in green manuring even for
+a shorter period (45-50 days), weeds get buried along with the green
+manure crops and are decomposed, which also add to the soil organic
+carbon. This operation facilitates better potato growth for posing tough
+competition to these detrimental plants. Seed bed should be prepared thoroughly depending upon soil type
+of a region. Pre-plant tillage operations for making a proper soil tilth
+not only accelerate faster emergence of potato plant, but also destroy
+weeds and give an edge to the crop. Seed bed should contain sufficient
+soil moisture and if moisture is low then pre-planting irrigation is
+advised before cultivation. A competitive edge is given to potato crop by way of optimized
+planting time. First of all, a variety should be planted at an optimum
+date and well-sprouted seed tubers should to be used at optimum crop
+geometry and planting depth. At planting, manures and fertilizers should be precisely placed in bands
+5-6 cm below seed tubers, so that these inputs remain in root zone
+of the crop for efficient nutrient utilisation. Inter-cultivation is done
+20-25 days after planting when plants attain 10-15 cm height. Weeds
+are removed and field is left open for a day for desiccation of remaining
+weeds. Remaining dose of nitrogen is applied and ridging is done in
+the morning of next day to have proper ridging. Soil application of
+granular pesticides is also done at the time of nitrogen application in
+case of seed potato crop. Hot weather cultivation and mulching
+Hot and dry summer season in a cropping system helps for weed’s
+desiccation. Two-three deep field cultivations in this period are very
+useful for the control of annuals and also for perennials like Cynodon
+dactylon L."
+Q09,Potato,How can weeds be controlled in potato fields?,3,POTATO_038,Potato,Weed Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",120,0.3590441942214966,"Chemical weed control
+Although chemical weed control is last resort, but it is quicker and
+less laborious and large area can be covered in a short period of time. This method minimizes the spread of contagious virus X and S in seed
+production programme since possibilities of contact with the plants are
+reduced. Contact and systemic herbicides are used depending upon
+weed flora and crop stage. The herbicides effective for weed control
+in potato crop are mentioned in Annexure 9. These are mainly pre-
+planting molecules which are applied before planting and mixed
+with the soil to avoid volatilization losses. Pre-emergence herbicides
+are applied within 3-5 days after planting of crop. Post-emergence
+herbicides are applied after emergence of weeds or crop (at about 5%
+emergence) or up to 1-3 leaf stage of weeds depending upon type of
+chemicals. Precautions in herbicide application
+Chemical based weed control requires attention in detail of molecule
+for its probable hazardous effect on human or animal health. All given
+label instructions should always be followed while working with these
+chemicals. Label claim indicates recommendation for particular crop;
+timing of its application related to crop stage and weeds growth, doses,
+coverage, manufacturing and expiry date, suitable environmental
+conditions (e.g. wind speed, atmospheric temperature) and its
+antidote/ first aid. Worker must follow all safety instructions during
+spraying. Wear suitable protective clothing, gloves and glasses while
+handling and spraying the herbicides. Wash chemical from skin or eyes
+immediately, if it has touched these organs. Avoid all contacts with
+mouth and do not breathe spray. Wash hands and exposed skin before
+meals and after work. Herbicides should be kept in original containers,
+tightly closed in a safe, cool, dry and properly ventilated place. Re-use
+of packing materials is prohibited to avoid any contamination. Application
+Information regarding direction for use should strictly be followed for
+better efficacy of herbicide and safety. Avoid drift as herbicide may
+damage sensitive crops in vicinity of potato crop, so do not spray in
+windy conditions. Care should be taken in avoiding spray overlap,
+as crop may be damaged due to over dose. Do not apply herbicide to
+potato crop if it is suffering from diseases, abiotic stress or nutrient
+deficiencies, or grown in acidic conditions."
+Q09,Potato,How can weeds be controlled in potato fields?,4,POTATO_037,Potato,Weed Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",120,0.3821743130683899,"Similarly, soil solarisation may be quite useful in specific
+situations or for premium potato crop like seed etc. Soil solarization is
+done using transparent polyethylene (TPE) film of 0.05 and 0.10 mm
+thickness for 30 and 40 days with and without conventional weeding
+in potato crop. Mulching is a very efficient way for smothering weed growth during
+crop season and more specifically for annuals. Main objective of
+mulching is to deprive weeds of solar radiation and thus inhibition of
+crop growth. Germination of weeds is also hampered and this practice
+helps in conserving soil moisture, which facilitate quick emergence of
+potato plants. Crop residue, dry straw, dry grasses, pine needles and
+other vegetative material may be utilized in this operation. Plastic
+mulching has also come up as a promising technique for weed control
+in combination with micro-irrigation. Mechanical weed control
+Mechanical methods include manual weeding with the help of hands,
+khurpi or hand hoe etc, animal drawn implements and tractor-operated
+machines. It is very significant due to concerns for the environment
+and emphasis on avoidance of chemicals. Removal of weed plants
+by hand or by manual implements like khurpi, hand hoe, spades etc
+is followed in many parts of the country. This may be a feasible and
+efficient method provided manual labour is available and cheap. This
+method is particularly better as it destroys weeds within the rows,
+which are generally not controlled by the cultivation. Animal-drawn three-tine cultivators are quite efficient and cost
+effective implements for inter-cultivation in potato crop. Narrow
+shovels are better for weeding operation as it will not damage roots
+and stolons of potato plants growing over ridges. One pair of bullocks
+per day can cover approximately one hectare of land. After inter-
+cultivation, animal-drawn single bottom ridger is used for earthing up
+of the crop. Tractor operated machines are very efficient and can cover
+larger fields in a day. Spring tine cultivators consisting of spring tines
+with narrow reversible shovels fitted to a tractor tool bar may cultivate
+three or more potato rows at a time. Tractor based mechanization can
+cover 3-5 hectare of crop field per day. Mechanical weed control has
+proved comparable to chemicals in terms of crop growth, yields and
+economics of weed management in potato crop."
+Q09,Potato,How can weeds be controlled in potato fields?,5,POTATO_019,Potato,Potato-Based Crop Module,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",95,0.4199170470237732,"Suitable regions
+Areas should have low aphid population period at least for 75 days
+from planting. Site should be free from soil borne pathogens and pests
+like wart, nematode, bacterial wilt, black scurf and common scab etc. North-western hills, north-western plain, north-central plains and
+north-eastern plains are suitable for potato seed production. Crop rotation
+Potato crop should be cultivated in alternate years in same field and
+green manuring should essentially be a part of crop rotation for disease
+free seed production. Do not cultivate crops like tomato, brinjal, chilli,
+capsicum, okra and cucurbits etc in the same field as they are common
+host for some of the viral, fungal and bacterial diseases. Region specific
+cropping systems may be developed for seed potato crop by keeping
+these points and timely planting of potato crop in view. Planting time
+Timely planting of seed crop is important to give sufficient growth
+period and to avoid critical period of vectors in later phase of crop. Seed potato is cultivated mainly during summer (March-October) in
+hills and autumn (October-March) in plains. Optimum planting time
+is when maximum day temperature is below 32°C and low night
+temperatures (<20°C) occur during tuberisation which is about 25-30
+days after planting. Better growth, tuber initiation and bulking take
+place in between 15-25°C. Hence planting time is so adjusted that
+tuber initiation and development coincides with night temperatures
+less than 20°C and day temperature remains below 30°C and available
+growing period is more than 70 days. In hills, March and April has
+optimum time for planting of the crop depending upon altitude
+and available soil moisture as majority of crop is rain fed. In plains,
+optimum planting time for Punjab is 5-15 October, for Haryana and
+Western Uttar Pradesh is 15-25 October and for Eastern Uttar Pradesh
+and Bihar is 25 October-05 November. Plant nutrition
+Moderate nutrition is provided to seed potato crop to avoid masking
+effect in leaves as detection and roguing of virus and other disease
+affected plants is critical activity during crop season. Another objective
+is to get maximum seed size tuber yield at harvest. Recommended
+macro-nutrient dose for seed potato production is 120 N: 100 P2O5: 100
+K2O kg/ha for hills and 175 N: 80 P2O5: 100 K2O kg/ha for plains."
+Q10,Potato,What are the recommended harvesting and storage practices for potatoes?,1,POTATO_060,Potato,Harvest and Post-Harvest Management,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",148,0.3041505813598633,"Harvest of potato should be done when tubers become mature and skin
+is properly set. Discontinue irrigation 8-10 days prior to haulm cutting
+(dehaulming) so that soil has enough moisture at the time of harvest
+and there is no formation of soil clods. Cut the haulms when crop is
+fully mature and after 10-15 days start digging of tubers, so that tuber
+skin becomes totally mature at the time of harvest and heap making. For
+seed or ware purpose potato meant for cold storage, harvesting can be
+done as per the time of haulm cutting. For processing varieties, harvest
+the crop at appropriate physiological maturity. For seed potatoes, start
+digging 10-15 days after dehaulming when peel is firm to withstand
+handling operations. Harvesting Methods: Potato tubers can be harvested by two popular
+methods viz., manual and mechanical harvesting. Manual harvesting: In manual harvesting hand tools like spade
+and khurpa are used for digging of potato tubers. For harvesting
+30-40 tonnes of potato per hectare from soil mass of around 1000 tonnes
+about 600-700 man-hours are required. Animal drawn plow is another
+option for manual harvesting. This method is faster in comparison to
+manual one, but harvesting is delayed and fields become dry in case of
+bigger farms. Mechanical harvesting: Tractor operated diggers or multipurpose
+diggers are used for digging of potatoes. They are fast, economical
+and cause least damage to the tubers and are popular for mechanical
+harvesting of potatoes. Adjust digger blade 4-5 cm below the tuber zone
+so that they do not cause any damage to potato tubers. Adjust forward
+speed of potato digger to have good soil separation and minimum
+direct impact of tubers on elevator web to avoid surface bruising. GAP after harvesting of potato tubers
+Perform variety wise harvest, handling and transport of potato tubers. 14. Harvest and Post-
+harvest Management
+Take adequate care to avoid bruising of tubers during harvesting,
+handling and transportation. Use plastic trays or any other suitable aids
+for tuber handling to avoid bruising of potato tubers. After harvesting,
+keep potato tubers in heaps for about 15 days for hardening of peel and
+shedding of adhered soil from tubers surface. Cushion the surface with
+10 cm straw (paddy or locally available material) or 15 mm thick soft
+perforated rubber and build potato heap on such soft surface."
+Q10,Potato,What are the recommended harvesting and storage practices for potatoes?,2,POTATO_063,Potato,Potato Storage,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",150,0.3307173252105713,"It is recommended that 2-4°C storage be used for
+potato seed only and the potatoes meant for table and processing should
+be stored at higher temperatures either under elevated temperatures
+of 10-12°C for long-term (6-8 months) or under non-refrigerated
+conditions for short-term (3-4 months). Non-refrigerated storage of potatoes: Potatoes can be store for 3-4
+months (up to June) after harvest in February/March under non-
+refrigerated storage. Sometimes, indigenous storage practices like
+pits, heaps, trenches and basements are used for storage. Improved
+heaps help to reduce the daily range of variation in temperatures while
+maintaining a high relative humidity (RH). While the day time variation
+in ambient temperature and relative humidity is considerable, the
+atmosphere inside the heap is quite stable. Weight loss and rottage are
+significantly reduced (<10%) in potatoes stored in heaps as compared
+to those stored at room temperature. Heaps may be protected from
+unseasonal rains by proper covering. However, after the onset of
+monsoon, potatoes can’t be stored in a non-refrigerated store because
+it works only under dry conditions. Short-term storage of potatoes for
+3-4 months is good enough as it helps avoid distress sale immediately
+after harvest and the farmer can get better returns by selling the
+potatoes in May or June, when potato prices start rising. Treatment
+of potatoes with sprout suppressants is useful and it is relatively easy
+to store potatoes under non-refrigerated conditions when they are
+dormant. Indian potato varieties have a dormancy period of 6-8 weeks. Once the dormancy period is over, sprouting begins. Weight loss in
+potatoes during storage is mainly due to water loss from the tubers and
+the weight loss is much more in sprouted tubers. The extent of rotting
+is high under non-refrigerated storage systems as the temperature
+and humidity conditions are favourable for aggravating the infection. Appropriate pre and post-harvest measures/ precautions needs to be
+followed. Potatoes stored in heaps are highly suitable for processing
+due to low reducing sugar content and preferred as table potatoes too."
+Q10,Potato,What are the recommended harvesting and storage practices for potatoes?,3,POTATO_022,Potato,Potato-Based Crop Module,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",95,0.35380464792251587,"TABLE POTATOES
+Approximately 90% of potatoes consumed at national level are fresh
+potatoes. Variety, taste, texture and tuber size preference varies from
+region to region. Crop season and duration also has distinct differences
+in different agro-climatic regions. So production technologies should
+be specific, precise and suitable for a particular zone. In this part critical
+points for table potato production have been discussed. Season/ type of crop (early/main/late)
+In plains, ware crop is raised as early (September- November),
+main (October- February) and spring (January- March) crop with
+the objective of either selling produce immediately after harvest for
+fetching premium price in early season or in summers. However,
+majority of produce from plain region is stored in cold stores, which is
+disposed of during lengthy off-season (April- November) depending
+upon consumer demand and market behaviour. Early crop is mostly
+grown in foot hills of north western hills and north western plain
+region. This crop has duration of 55-75 days depending upon market
+demand. Spring crop has very less area and this is also grown in same
+region for a crop duration of approximately 75 days. Both crop have
+same objective of fetching better price by selling fresh potatoes. Main
+crop has major share in table potatoes and is taken up in all regions. Its
+crop duration varies from 90 to 110 days and only part of it goes fresh in
+market. Most of the produce is either traditionally stored or cold stored
+for having higher profits in long summer season. In hills, potato crop
+is grown depending upon altitude. Potato crop is taken during April/
+May- August/ September in high hills (more than 2000 m) and mid
+hills (1800-2000 m). However, early (September- November) or spring
+(January- March) crop is possible in lower hills (lower than 1800 m). In plateau region majority of crop is taken during rainy season (May/
+June- September) while some acreage is also there in winter season
+(October/ November- February) with irrigation facility. Potato based cropping and inter-cropping systems
+Ware crop production and its duration is affected by principal crops
+of an agro-climatic region. Farmers should select potato varieties and
+adjust crop duration suitable to their overall farming situation. Similar
+is the case with inter-cropping systems as these are mostly followed
+by farmers having smaller acreage north-central and north-eastern
+plains and hill regions."
+Q10,Potato,What are the recommended harvesting and storage practices for potatoes?,4,POTATO_062,Potato,Potato Storage,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",150,0.36966270208358765,"and varieties shall be packed separately. Presence of any disease, pest
+or defect which may be established by cutting the tuber shall be taken
+into account and tubers having cuts worm and slug holes reaching into
+flesh shall be regarded as damaged. Potatoes affected by greenness
+superficial disease or damage shall not be regarded as diseased or
+damaged unless more than 10% of surface is affected. A potato shall
+only be regarded as affected by soft rot, if at the time of inspection, it is
+squashy or the surface is at some part distinctly broken or wet owing
+to disease. The Agmark grade standards of table potato are furnished
+in Annexure 17 and 18. Potato storage
+Pack the well cured and graded tubers in bags. Two kinds of bags
+are prevalent in India i.e. jute bags and synthetic leno bags. The
+recommended capacity for these bags is 40 kg. The potatoes meant
+for processing are stored at 10-12°C with the use of CIPC (isopropyl
+N-(3-chlorophenyl) carbamate) where there is minimum accumulation
+of reducing sugars and light coloured chips/French fries can be
+prepared. In case of seed potatoes, the treated tubers should be stored
+in gunny bags during their storage. In hills, store the seed tubers in
+country store while in plains in cold storage at 3- 4°C. After every two
+months, turn the bag once. In the Indo-Gangetic plains, most of the potatoes are harvested in
+February-March when the temperatures begin to rise and thus, they
+have to be stored during the hot summer months. The storage method
+depends on the required duration of storage and destined use of
+potatoes which is broadly divided into two categories viz., refrigerated
+storage and non-refrigerated storage
+Refrigerated storage: Refrigerated storages are generally used for
+long-term storage of seed and table potatoes. This is essentially done in
+commercial cold storages since potatoes harvested in February-March
+have to be stored until October or so for around 6-8 months. Storage at 2-4°C: Low temperature storage is effective as 4°C
+temperature control sprouting and reduces  physiological losses. The
+storage of seed potatoes at 2-4°C in cold store is ideal. Storage of ware
+potatoes at 2-4°C is not desirable; besides, the cold stored potatoes are
+unfit for processing."
+Q10,Potato,What are the recommended harvesting and storage practices for potatoes?,5,POTATO_003,Potato,Soil Requirements,"Good Agricultural Practices (GAP) for Production of Potato Crop, ICAR-Central Potato Research Institute",86,0.38744837045669556,"Potatoes are grown on a wide range of soils varying from sands to
+clay loams preferring well drained soils with a neutral pH (5.5- 7.5)
+and low salinity. Potatoes are prone to common scab if grown in high
+pH soils. Managing proper soil structure, moisture and temperature is
+important for good crop cultivation practices. Role of soil in plant growth and productivity
+Soil particularly its physical component is important for carrying out
+good cultivation practices as it affects crop at every stage of growth
+and development and harvesting. Main aim of crop management is to
+harvest maximum sustainable productivity in long run by maintaining
+soil health. Decision on crop rotation, water management, minimum
+required mechanical operations and utilization of crop residue and
+organic matter is the key for maintaining better soil physical structure
+in potato cultivation. Good soil structure enhances aeration, root
+penetration, water holding capacity, drainage and microbial activity. This is very significant aspect for faster emergence, crop growth,
+prolonged canopy cover, tuber development and bulking with
+minimum deformities, efficient harvesting and ultimately higher
+marketable productivity. Tuber shape and size is affected by soil
+physical conditions. An ideal potato soil should be well structured, with
+good drainage to allow proper root aeration and tuber development
+with minimal root disease infestation. Soil compaction
+Soil compaction is reduction in soil pore volume and increase in bulk
+density. Soil compaction is usually caused by pressure on soil greater
+than the soil structure can stand. Pressure exerted by machines decreases
+pore space as the air or water is squeezed out. Soil compaction leads to
+formation of clearly distinct compacted layer of 20-100 mm thickness
+normally below the ploughing depth. Compaction of soil may reduce
+crop growth, root development and tuber yield. Reduction in root
+5. Suitable Soils for
+Potato Cultivation
+density and depth leads to inefficient water utilization from soil which
+increases the requirement for frequent irrigation. Soil compaction
+reduces amount of pores, especially large pores. This affects water
+holding capacity and infiltration rate, thus compact soils are more prone
+to water logging and risks of tuber rot diseases due to unseasonal rains. Tuber deformities and secondary growth may increase in compacted
+soils as a result of changing soil moisture conditions."
+Q11,Wheat,What climatic conditions are suitable for wheat cultivation?,1,WHEAT_005,Wheat,Agronomic Practices,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",13,0.34368205070495605,The sowing time of wheat varies according to the agro-climatic zone and production conditions.
+Q11,Wheat,What climatic conditions are suitable for wheat cultivation?,2,WHEAT_001,Wheat,General Information,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",6,0.3913474678993225,"Wheat is an important cereal crop cultivated in India. Successful wheat cultivation depends on suitable varieties, proper sowing practices, nutrient management, irrigation, weed control, crop protection, and timely harvesting."
+Q11,Wheat,What climatic conditions are suitable for wheat cultivation?,3,WHEAT_021,Wheat,Micronutrient Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",14,0.432997465133667,The ICAR publication identifies the following nutrients as important in wheat-growing areas:
+Q11,Wheat,What climatic conditions are suitable for wheat cultivation?,4,WHEAT_028,Wheat,Weed Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",15,0.4510509967803955,The ICAR publication explains that wheat fields may contain:
+Q11,Wheat,What climatic conditions are suitable for wheat cultivation?,5,WHEAT_037,Wheat,Water Management and Irrigation,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",17,0.4634876847267151,"Water is an important resource for wheat cultivation. Proper irrigation scheduling helps improve crop growth, grain yield, and water-use efficiency."
+Q12,Wheat,How can farmers control weeds in wheat cultivation?,1,WHEAT_027,Wheat,Weed Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",15,0.21911007165908813,"Weeds compete with wheat plants for nutrients, water, sunlight and space. Proper weed management is important for healthy crop growth and improved productivity."
+Q12,Wheat,How can farmers control weeds in wheat cultivation?,2,WHEAT_031,Wheat,Weed Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",16,0.3402665853500366,"- Identifying the weed species present in the field.
+
+- Using suitable cultural and mechanical weed-control practices.
+
+- Following locally recommended weed-management methods.
+
+- Monitoring fields regularly for weed growth.
+
+- Preventing the spread of herbicide-resistant weeds."
+Q12,Wheat,How can farmers control weeds in wheat cultivation?,3,WHEAT_002,Wheat,Agronomic Practices,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",11,0.3435748815536499,"Appropriate crop management practices such as fertilization, irrigation, weed management, crop geometry and crop residue management help improve wheat productivity."
+Q12,Wheat,How can farmers control weeds in wheat cultivation?,4,WHEAT_030,Wheat,Weed Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",16,0.3671175241470337,Weed management can include:
+Q12,Wheat,How can farmers control weeds in wheat cultivation?,5,WHEAT_001,Wheat,General Information,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",6,0.4008978605270386,"Wheat is an important cereal crop cultivated in India. Successful wheat cultivation depends on suitable varieties, proper sowing practices, nutrient management, irrigation, weed control, crop protection, and timely harvesting."
+Q13,Wheat,What are the common diseases affecting wheat crops?,1,WHEAT_048,Wheat,Crop Protection – Wheat Diseases and Pest Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",19,0.31654608249664307,Rust diseases are important fungal diseases affecting wheat.
+Q13,Wheat,What are the common diseases affecting wheat crops?,2,WHEAT_056,Wheat,Crop Protection – Wheat Diseases and Pest Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",22,0.3829959034919739,Powdery mildew is a fungal disease affecting wheat plants.
+Q13,Wheat,What are the common diseases affecting wheat crops?,3,WHEAT_047,Wheat,Crop Protection – Wheat Diseases and Pest Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",18,0.38380002975463867,Crop protection is important for maintaining wheat crop health and productivity. The ICAR publication explains that growing resistant varieties is an effective and environmentally friendly method of managing diseases and pests.
+Q13,Wheat,What are the common diseases affecting wheat crops?,4,WHEAT_001,Wheat,General Information,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",6,0.4166966676712036,"Wheat is an important cereal crop cultivated in India. Successful wheat cultivation depends on suitable varieties, proper sowing practices, nutrient management, irrigation, weed control, crop protection, and timely harvesting."
+Q13,Wheat,What are the common diseases affecting wheat crops?,5,WHEAT_057,Wheat,Crop Protection – Wheat Diseases and Pest Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",22,0.4199448227882385,"**Management practices:**
+
+- Monitor the crop for disease symptoms.
+
+- Grow suitable varieties recommended for the region.
+
+- Use disease-management measures based on current local agricultural advice."
+Q14,Wheat,How should irrigation be managed during wheat cultivation?,1,WHEAT_037,Wheat,Water Management and Irrigation,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",17,0.2164575457572937,"Water is an important resource for wheat cultivation. Proper irrigation scheduling helps improve crop growth, grain yield, and water-use efficiency."
+Q14,Wheat,How should irrigation be managed during wheat cultivation?,2,WHEAT_002,Wheat,Agronomic Practices,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",11,0.3113994598388672,"Appropriate crop management practices such as fertilization, irrigation, weed management, crop geometry and crop residue management help improve wheat productivity."
+Q14,Wheat,How should irrigation be managed during wheat cultivation?,3,WHEAT_044,Wheat,Water Management and Irrigation,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",18,0.333893358707428,"Farmers should:
+
+- Avoid unnecessary irrigation.
+
+- Use water according to crop requirements.
+
+- Maintain soil health through balanced nutrient management.
+
+- Adopt suitable water-saving technologies.
+
+- Consider local agricultural recommendations before following an irrigation schedule."
+Q14,Wheat,How should irrigation be managed during wheat cultivation?,4,WHEAT_001,Wheat,General Information,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",6,0.3387219309806824,"Wheat is an important cereal crop cultivated in India. Successful wheat cultivation depends on suitable varieties, proper sowing practices, nutrient management, irrigation, weed control, crop protection, and timely harvesting."
+Q14,Wheat,How should irrigation be managed during wheat cultivation?,5,WHEAT_072,Wheat,Crop Protection – Wheat Diseases and Pest Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",24,0.37520545721054077,Follow suitable crop-management practices.
+Q15,Wheat,What nutrient management practices improve wheat growth?,1,WHEAT_021,Wheat,Micronutrient Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",14,0.29631495475769043,The ICAR publication identifies the following nutrients as important in wheat-growing areas:
+Q15,Wheat,What nutrient management practices improve wheat growth?,2,WHEAT_002,Wheat,Agronomic Practices,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",11,0.29939430952072144,"Appropriate crop management practices such as fertilization, irrigation, weed management, crop geometry and crop residue management help improve wheat productivity."
+Q15,Wheat,What nutrient management practices improve wheat growth?,3,WHEAT_020,Wheat,Micronutrient Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",14,0.32616329193115234,Micronutrients are essential for healthy wheat crop growth and development. Nutrient deficiencies in soil can affect crop productivity.
+Q15,Wheat,What nutrient management practices improve wheat growth?,4,WHEAT_087,Wheat,"Harvesting, Threshing and Storage","ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",32,0.37412673234939575,"Harvesting, threshing and proper storage are important activities in wheat cultivation. Following suitable post-harvest practices helps reduce grain losses and maintain grain quality."
+Q15,Wheat,What nutrient management practices improve wheat growth?,5,WHEAT_072,Wheat,Crop Protection – Wheat Diseases and Pest Management,"ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",24,0.3872963786125183,Follow suitable crop-management practices.

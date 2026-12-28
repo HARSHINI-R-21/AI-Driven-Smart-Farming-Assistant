@@ -1,0 +1,3 @@
+# Pyrefly configuration for Smart Farming Assistant (Milestone 1)
+# Directs Pyrefly to resolve third-party packages from the project virtual environment
+site-packages-path = ["vector_env/Lib/site-packages"]

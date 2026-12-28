@@ -1,0 +1,195 @@
+================================================================================
+AGRICULTURAL RETRIEVAL QUALITY EVALUATION REPORT
+Project: AI-Driven Smart Farming Assistant with Multilingual Guidance
+Collection: agricultural_knowledge | Total Stored Records: 189
+Model: all-MiniLM-L6-v2 (ONNX) | Dimension: 384 | Distance Metric: Cosine
+================================================================================
+
+1. EXECUTIVE SUMMARY & BENCHMARKS
+--------------------------------------------------------------------------------
+Total Queries Evaluated:               15
+Total Retrieved Chunks Evaluated:      75 (Top 5 per query)
+
+Result Label Breakdown:
+  - Relevant:                          28 (37.3%)
+  - Partially Relevant:                11 (14.7%)
+  - Irrelevant:                        36 (48.0%)
+  - Total Cross-Crop Interferences:    21 (28.0%)
+
+Query-Level Outcome Summary:
+  - Successful Queries:                12 / 15 (80.0%)
+  - Partially Successful Queries:      1 / 15 (6.7%)
+  - Failed Queries (Retrieval Error):  1 / 15 (6.7%)
+  - Failed Queries (Coverage Gap):     1 / 15 (6.7%)
+  - Effective Query Success Rate:      86.7% (Successful + Partially Successful)
+
+2. CROP-WISE RETRIEVAL PERFORMANCE
+--------------------------------------------------------------------------------
++----------+---------+----------+--------------------+------------+------------+--------------------+
+| Crop     | Queries | Relevant | Partially Relevant | Irrelevant | Cross-Crop | Useful Info Rate % |
++----------+---------+----------+--------------------+------------+------------+--------------------+
+| Tomato   | 5       | 4        | 0                  | 21         | 17         |              16.0% |
+| Potato   | 5       | 13       | 4                  | 8          | 4          |              68.0% |
+| Wheat    | 5       | 11       | 7                  | 7          | 0          |              72.0% |
++----------+---------+----------+--------------------+------------+------------+--------------------+
+
+3. QUERY-BY-QUERY DETAILED AUDIT
+--------------------------------------------------------------------------------
+Query ID:        Q01 [Tomato]
+Question:        What are the common diseases affecting tomato plants?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 2 Relevant, 0 Partially Relevant, 3 Irrelevant (Cross-Crop: 2)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 12)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (2 relevant, 0 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q02 [Tomato]
+Question:        How can farmers control pests in tomato cultivation?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 1 Relevant, 0 Partially Relevant, 4 Irrelevant (Cross-Crop: 4)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 3)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (1 relevant, 0 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q03 [Tomato]
+Question:        What irrigation practices are recommended for tomato crops?
+Assessment:      Failed (Retrieval Failure)
+Top 1 Rank:      Irrelevant
+Top 5 Breakdown: 0 Relevant, 0 Partially Relevant, 5 Irrelevant (Cross-Crop: 4)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 4)
+Key Diagnosis:   4 supporting chunks exist in the dataset (TOMATO_001, TOMATO_007, TOMATO_022), but retrieval failed due to cross-crop interference or distance thresholding.
+--------------------------------------------------------------------------------
+Query ID:        Q04 [Tomato]
+Question:        What nutrient management practices are suitable for tomato cultivation?
+Assessment:      Partially Successful
+Top 1 Rank:      Irrelevant
+Top 5 Breakdown: 1 Relevant, 0 Partially Relevant, 4 Irrelevant (Cross-Crop: 4)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 3)
+Key Diagnosis:   Retrieved useful supporting information (1 relevant, 0 partially relevant), but query ranking would benefit from metadata filtering or reranking.
+--------------------------------------------------------------------------------
+Query ID:        Q05 [Tomato]
+Question:        What are the recommended harvesting practices for tomatoes?
+Assessment:      Failed (Dataset Coverage Gap)
+Top 1 Rank:      Irrelevant
+Top 5 Breakdown: 0 Relevant, 0 Partially Relevant, 5 Irrelevant (Cross-Crop: 3)
+Coverage Status: Dataset Coverage Gap (Supporting DB Chunks Found: 0)
+Key Diagnosis:   Zero supporting chunks for Tomato harvesting practices and post-harvest handling for tomato exist in the indexed 189 records. Failure is due to dataset absence, not vector ranking.
+--------------------------------------------------------------------------------
+Query ID:        Q06 [Potato]
+Question:        What soil conditions are suitable for potato cultivation?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 2 Relevant, 2 Partially Relevant, 1 Irrelevant (Cross-Crop: 0)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 45)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (2 relevant, 2 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q07 [Potato]
+Question:        How can farmers manage late blight in potato crops?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 3 Relevant, 0 Partially Relevant, 2 Irrelevant (Cross-Crop: 0)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 8)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (3 relevant, 0 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q08 [Potato]
+Question:        What fertilizer management practices are recommended for potatoes?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 2 Relevant, 1 Partially Relevant, 2 Irrelevant (Cross-Crop: 1)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 18)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (2 relevant, 1 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q09 [Potato]
+Question:        How can weeds be controlled in potato fields?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 3 Relevant, 0 Partially Relevant, 2 Irrelevant (Cross-Crop: 2)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 6)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (3 relevant, 0 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q10 [Potato]
+Question:        What are the recommended harvesting and storage practices for potatoes?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 3 Relevant, 1 Partially Relevant, 1 Irrelevant (Cross-Crop: 1)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 16)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (3 relevant, 1 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q11 [Wheat]
+Question:        What climatic conditions are suitable for wheat cultivation?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 1 Relevant, 1 Partially Relevant, 3 Irrelevant (Cross-Crop: 0)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 1)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (1 relevant, 1 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q12 [Wheat]
+Question:        How can farmers control weeds in wheat cultivation?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 2 Relevant, 3 Partially Relevant, 0 Irrelevant (Cross-Crop: 0)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 10)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (2 relevant, 3 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q13 [Wheat]
+Question:        What are the common diseases affecting wheat crops?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 4 Relevant, 0 Partially Relevant, 1 Irrelevant (Cross-Crop: 0)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 40)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (4 relevant, 0 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q14 [Wheat]
+Question:        How should irrigation be managed during wheat cultivation?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 2 Relevant, 2 Partially Relevant, 1 Irrelevant (Cross-Crop: 0)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 14)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (2 relevant, 2 partially relevant).
+--------------------------------------------------------------------------------
+Query ID:        Q15 [Wheat]
+Question:        What nutrient management practices improve wheat growth?
+Assessment:      Successful
+Top 1 Rank:      Relevant
+Top 5 Breakdown: 2 Relevant, 1 Partially Relevant, 2 Irrelevant (Cross-Crop: 0)
+Coverage Status: Covered in Dataset (Supporting DB Chunks Found: 12)
+Key Diagnosis:   Successfully retrieved directly relevant information in top ranks (2 relevant, 1 partially relevant).
+--------------------------------------------------------------------------------
+
+4. COMMON RETRIEVAL ERRORS & ROOT CAUSE ANALYSIS
+--------------------------------------------------------------------------------
+1. Cross-Crop Semantic Contamination (Primary Error):
+   - Observed in 21 out of 75 results (28.0% of all retrieved chunks).
+   - Severely affected Tomato queries (17 cross-crop chunks out of 25).
+   - Root Cause: Generic agricultural terminology ('irrigation practices', 'disease management',
+     'pest control') creates strong dense semantic similarity across crops when no metadata filter
+     (e.g., where={"crop": "Tomato"}) is applied during vector retrieval.
+
+2. Dataset Imbalance Bias:
+   - The current indexed knowledge base has an asymmetrical distribution:
+     Wheat (91 chunks, 48.1%) > Potato (68 chunks, 36.0%) > Tomato (30 chunks, 15.9%).
+     Consequently, Wheat and Potato chunks frequently outranked Tomato chunks in unconstrained search.
+
+3. Generic Boilerplate Chunks:
+   - Chunk WHEAT_072 ('Follow suitable crop-management practices') was retrieved across multiple
+     queries (Q03, Q04, Q05, Q08, Q14, Q15) due to broad wording, functioning as semantic noise.
+
+4. Dataset Coverage Gap vs. Retrieval Ranking Failure:
+   - Q05 ('What are the recommended harvesting practices for tomatoes?'):
+     * Status: DATASET COVERAGE GAP.
+     * Evidence: Direct inspection of all 30 Tomato chunks confirms zero chunks exist regarding
+       tomato harvesting or picking. Retrieval failure is purely due to dataset absence.
+   - Q03 ('What irrigation practices are recommended for tomato crops?'):
+     * Status: RETRIEVAL FAILURE.
+     * Evidence: ChromaDB contains 4 valid tomato irrigation chunks (TOMATO_001, TOMATO_007,
+       TOMATO_027), but cross-crop Wheat chunks outranked them in top 5.
+
+5. METHODOLOGY & LIMITATIONS NOTICE
+--------------------------------------------------------------------------------
+- This evaluation uses a deterministic rule-based semantic framework grounded in crop matching,
+  thematic topic alignment, and verified agronomic keyword presence.
+- No paid or external LLM APIs were used. All evaluations were computed locally inside vector_env.
+- Automated labels are intended for engineering quality triage and baseline benchmarking;
+  they do not substitute for human domain-expert validation.
+- All 189 underlying ChromaDB records and original evaluation CSVs were strictly preserved.
+================================================================================

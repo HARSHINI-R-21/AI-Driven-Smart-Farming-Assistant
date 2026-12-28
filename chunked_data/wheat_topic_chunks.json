@@ -1,0 +1,982 @@
+[
+    {
+        "crop": "Wheat",
+        "topic": "General Information",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 6,
+        "region": "India (zone-specific details retained in text)",
+        "section": "General Information",
+        "text": "Wheat is an important cereal crop cultivated in India. Successful wheat cultivation depends on suitable varieties, proper sowing practices, nutrient management, irrigation, weed control, crop protection, and timely harvesting.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 11,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Crop Management Practices",
+        "text": "Appropriate crop management practices such as fertilization, irrigation, weed management, crop geometry and crop residue management help improve wheat productivity.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 11,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Crop Management Practices",
+        "text": "The ICAR guide describes resource conservation technologies such as:\n\n- Zero-tillage technology\n\n- Rotary tillage\n\n- Furrow Irrigated Raised Beds (FIRBs)",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 12,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Crop Management Practices",
+        "text": "These technologies aim to reduce cultivation costs and improve resource-use efficiency.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Sowing Time",
+        "text": "The sowing time of wheat varies according to the agro-climatic zone and production conditions.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Sowing Time",
+        "text": "| Zone | Irrigated, timely sowing |\n\n|---|---|\n\n| Northern Hills Zone (NHZ) | 1–15 November |\n\n| North Western Plains Zone (NWPZ) | 1–15 November |\n\n| North Eastern Plains Zone (NEPZ) | 10–20 November |\n\n| Central Zone (CZ) | 10–20 November |\n\n| Peninsular Zone (PZ) | 1–15 November |\n\n| Southern Hills Zone (SHZ) | Mid-November |",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Seed Rate",
+        "text": "The publication provides the following seed rates:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Seed Rate",
+        "text": "| Sowing condition | Seed rate |\n\n|---|---|\n\n| Irrigated, timely sown | 100 kg/ha |\n\n| Irrigated, late sown | 125 kg/ha |\n\n| Rainfed | 125 kg/ha |",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application",
+        "text": "The ICAR guide provides the following zone-wise fertilizer doses:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application",
+        "text": "**Northern Hills Zone (NHZ)**",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application",
+        "text": "- Irrigated, timely sown: 120:60:40 kg NPK/ha.\n\n- Irrigated, late sown: 90:60:40 kg NPK/ha.\n\n- Rainfed: 60:30:20 kg NPK/ha.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application",
+        "text": "**North Western Plains Zone (NWPZ) and North Eastern Plains Zone (NEPZ)**",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application",
+        "text": "- Irrigated, timely sown: 150:60:40 kg NPK/ha.\n\n- Irrigated, late sown: 120:60:40 kg NPK/ha.\n\n- Rainfed: 60:30:20 kg NPK/ha.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application",
+        "text": "**Central Zone (CZ), Peninsular Zone (PZ) and Southern Hills Zone (SHZ)**",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application Method",
+        "text": "According to the publication:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 13,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Fertilizer Application Method",
+        "text": "- Apply one-third of nitrogen and the full quantity of phosphorus and potassium as basal fertilizer at sowing.\n\n- Apply the remaining nitrogen in two equal splits.\n\n- Apply the remaining nitrogen at the first and second irrigation.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 14,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Soil Health Management",
+        "text": "The publication highlights the importance of maintaining soil health.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 14,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Soil Health Management",
+        "text": "Suggested approaches include:\n\n- Adopting zero tillage and conservation agriculture.\n\n- Retaining or incorporating crop residues.\n\n- Introducing leguminous crops such as moong bean.\n\n- Practising green manuring.\n\n- Applying balanced NPK fertilizers.\n\n- Applying micronutrients according to soil deficiencies.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Agronomic Practices",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 0,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Dataset Quality Note",
+        "text": "The above sowing dates, seed rates and fertilizer doses are reproduced from the ICAR pocket guide. The recommendations are from an older publication and must be checked against current state agricultural university or ICAR recommendations before being used as farmer-facing advice.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Micronutrient Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 14,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Micronutrient Management",
+        "text": "Micronutrients are essential for healthy wheat crop growth and development. Nutrient deficiencies in soil can affect crop productivity.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Micronutrient Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 14,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Common Nutrient Deficiencies",
+        "text": "The ICAR publication identifies the following nutrients as important in wheat-growing areas:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Micronutrient Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 14,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Common Nutrient Deficiencies",
+        "text": "- Zinc (Zn)\n\n- Manganese (Mn)\n\n- Iron (Fe)\n\n- Copper (Cu)\n\n- Molybdenum (Mo)\n\n- Boron (B)\n\n- Sulphur (S)",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Micronutrient Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 14,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Zinc Management",
+        "text": "- Zinc sulphate application is suggested in areas where zinc deficiency is prevalent.\n\n- The publication mentions soil application of zinc sulphate at 25 kg/ha once a year or 10 kg/ha for each crop.\n\n- It also describes foliar application for crops showing zinc deficiency symptoms.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Micronutrient Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 15,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Manganese Management",
+        "text": "- Manganese deficiency can affect wheat crop growth.\n\n- The publication describes manganese sulphate (MnSO4) foliar application for correcting deficiency.\n\n- Nutrient application should be based on soil testing and locally recommended agricultural guidance.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Micronutrient Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 15,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Sulphur Management",
+        "text": "- Sulphur is an important nutrient for crop development.\n\n- Sulphur deficiency can be corrected through suitable soil or foliar application.\n\n- Balanced nutrient management helps maintain soil fertility.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Micronutrient Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 14,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Soil Health Recommendations",
+        "text": "The publication highlights:\n\n- Balanced use of NPK fertilizers.\n\n- Application of farmyard manure (FYM).\n\n- Need-based micronutrient application.\n\n- Crop residue management.\n\n- Green manuring and conservation agriculture.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 15,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Weed Management",
+        "text": "Weeds compete with wheat plants for nutrients, water, sunlight and space. Proper weed management is important for healthy crop growth and improved productivity.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 15,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Types of Weeds",
+        "text": "The ICAR publication explains that wheat fields may contain:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 15,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Types of Weeds",
+        "text": "1. Grassy weeds\n\n2. Broad-leaved weeds",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 16,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Weed Management Methods",
+        "text": "Weed management can include:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 16,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Weed Management Methods",
+        "text": "- Identifying the weed species present in the field.\n\n- Using suitable cultural and mechanical weed-control practices.\n\n- Following locally recommended weed-management methods.\n\n- Monitoring fields regularly for weed growth.\n\n- Preventing the spread of herbicide-resistant weeds.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 16,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Herbicide Resistance",
+        "text": "The publication discusses herbicide-resistant Phalaris minor, a grassy weed found in wheat-growing regions.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 16,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Herbicide Resistance",
+        "text": "It highlights the importance of selecting weed-management methods according to the weed species and resistance situation.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 16,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Important Precaution",
+        "text": "The herbicide names and chemical recommendations in this older ICAR publication must not be treated as current application instructions.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Weed Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 17,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Important Precaution",
+        "text": "Farmers should consult the latest recommendations from their State Agricultural University, ICAR institute or Krishi Vigyan Kendra before using any herbicide.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Dataset Quality Note",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 0,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Dataset Quality Note",
+        "text": "- Source: ICAR – Directorate of Wheat Research, Karnal.\n\n- Publication: Wheat Cultivation in India – Pocket Guide.\n\n- Publication period: 2014.\n\n- Micronutrient and weed-management information is retained for agricultural knowledge reference.\n\n- Chemical recommendations require current verification.\n\n- Nutrient requirements depend on soil conditions and local agro-climatic factors.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 17,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Water Management and Irrigation",
+        "text": "Water is an important resource for wheat cultivation. Proper irrigation scheduling helps improve crop growth, grain yield, and water-use efficiency.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 17,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Irrigation Management",
+        "text": "- Irrigation should be scheduled according to soil type, crop growth stage, rainfall, and water availability.\n\n- Under normal conditions, four to six irrigations may be sufficient, depending on local conditions.\n\n- The Crown Root Initiation (CRI) stage is one of the most critical stages for irrigation. Moisture stress during this stage can affect root development and crop yield.\n\n- Flowering is also an important stage when adequate soil moisture is required.\n\n- When water availability is limited, irrigation should be prioritized at critical crop growth stages.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 18,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Irrigation Scheduling Stages",
+        "text": "The ICAR publication describes six important stages for irrigation scheduling:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 18,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Irrigation Scheduling Stages",
+        "text": "1. Crown Root Initiation – 21 Days After Sowing (DAS)\n\n2. First Node – 45 DAS\n\n3. Jointing – 65 DAS\n\n4. Boot Stage – 85 DAS\n\n5. Milk Stage – 105 DAS\n\n6. Dough Stage – 120 DAS",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 18,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Irrigation Scheduling Stages",
+        "text": "The number and timing of irrigations should be adjusted according to available water and local growing conditions.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 18,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Water-Saving Irrigation Practices",
+        "text": "- **Sprinkler Irrigation:** Suitable for very light soils and areas with undulating land.\n\n- **Bed Planting:** Can help reduce irrigation water use, particularly in areas facing water scarcity.\n\n- **Laser Land Levelling:** Helps distribute irrigation water uniformly and improves water-use efficiency.\n\n- **Micro-Irrigation:** Can support efficient irrigation water management.\n\n- **Conservation Agriculture:** Helps improve long-term soil and water resource management.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 18,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Sustainable Water Management",
+        "text": "Excessive use of groundwater can lower the underground water table and affect long-term agricultural sustainability.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 18,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Sustainable Water Management",
+        "text": "Farmers should:\n\n- Avoid unnecessary irrigation.\n\n- Use water according to crop requirements.\n\n- Maintain soil health through balanced nutrient management.\n\n- Adopt suitable water-saving technologies.\n\n- Consider local agricultural recommendations before following an irrigation schedule.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 0,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Dataset Quality Note",
+        "text": "The irrigation information is extracted from the ICAR Directorate of Wheat Research publication, *Wheat Cultivation in India – Pocket Guide*.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Water Management and Irrigation",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 0,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Dataset Quality Note",
+        "text": "The irrigation stages and recommendations are historical reference information. Actual irrigation requirements vary according to soil type, climate, rainfall, wheat variety, and region. Current local agricultural guidance should be verified before providing recommendations to farmers.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 18,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Crop Protection – Wheat Diseases and Pest Management",
+        "text": "Crop protection is important for maintaining wheat crop health and productivity. The ICAR publication explains that growing resistant varieties is an effective and environmentally friendly method of managing diseases and pests.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 19,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Rust Diseases",
+        "text": "Rust diseases are important fungal diseases affecting wheat.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 19,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Rust Diseases",
+        "text": "The three major types are:\n\n- **Yellow Rust (Stripe Rust):** A major concern in the Northern Hills, North Western Plains and North Eastern Plains zones.\n\n- **Brown Rust (Leaf Rust):** A disease affecting wheat leaves.\n\n- **Stem Rust (Black Rust):** A disease affecting wheat stems.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 20,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Rust Diseases",
+        "text": "The publication highlights that stem and leaf rust are important in the Central, Peninsular and Southern Hills zones.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 19,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Rust Diseases",
+        "text": "**Management practices:**\n\n- Grow suitable disease-resistant varieties recommended for the local agricultural zone.\n\n- Monitor the crop regularly for early disease symptoms.\n\n- Pay attention to fields where early infection may occur.\n\n- Follow current local agricultural recommendations for disease management.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 21,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Loose Smut",
+        "text": "Loose smut is a seed-borne fungal disease of wheat. Infected seeds can spread the disease to the crop.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 21,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Loose Smut",
+        "text": "**Management practices described in the publication:**\n\n- Use healthy and disease-free seeds.\n\n- Follow appropriate seed treatment practices.\n\n- Consider integrated management using biological agents and suitable seed-treatment methods.\n\n- Obtain current seed-treatment recommendations from agricultural experts.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 22,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Karnal Bunt",
+        "text": "Karnal bunt is a wheat disease that is particularly important in seed production and grain intended for export.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 22,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Karnal Bunt",
+        "text": "**Management practices:**\n\n- Grow resistant varieties recommended for the local area.\n\n- Use suitable crop-management practices.\n\n- Avoid using infected seed.\n\n- Follow local agricultural guidance in areas where Karnal bunt occurs.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 22,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Powdery Mildew",
+        "text": "Powdery mildew is a fungal disease affecting wheat plants.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 22,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Powdery Mildew",
+        "text": "**Management practices:**\n\n- Monitor the crop for disease symptoms.\n\n- Grow suitable varieties recommended for the region.\n\n- Use disease-management measures based on current local agricultural advice.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 22,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Foliar Blight",
+        "text": "Foliar blight is identified in the publication as an important crop-health problem in the North Eastern Plains Zone (NEPZ).",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 22,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Foliar Blight",
+        "text": "**Management practices:**\n\n- Grow varieties recommended for the region.\n\n- Prefer varieties with suitable disease resistance.\n\n- Monitor crop health throughout the growing season.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 23,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Flag Smut",
+        "text": "Flag smut is reported as a disease affecting wheat fields in parts of Punjab, Haryana, Rajasthan and other areas of the North Western Plains Zone.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 23,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Flag Smut",
+        "text": "**Management practices:**\n\n- Use healthy seeds.\n\n- Follow appropriate seed-treatment practices.\n\n- Take additional precautions in fields with a history of flag smut.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 23,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Termite Management",
+        "text": "Termites can damage wheat seeds and growing plants, particularly in areas where termite infestation is common.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 23,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Termite Management",
+        "text": "**Management practices:**\n\n- Monitor fields for termite damage.\n\n- Use suitable preventive crop-management practices.\n\n- Pay attention to crops grown on raised beds in termite-prone areas.\n\n- Follow locally approved pest-management recommendations.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 27,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Termite Management",
+        "text": "The publication also notes that zero-tillage fields may experience less termite damage in some conditions.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Aphid Management",
+        "text": "Aphids are insect pests that feed on wheat plants.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Aphid Management",
+        "text": "Regularly inspect the crop, especially field borders.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Aphid Management",
+        "text": "Monitor the appearance and spread of aphids.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Aphid Management",
+        "text": "Protect beneficial insects such as ladybird beetles, which feed on aphids.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Aphid Management",
+        "text": "Use pest-control measures only when required and according to current agricultural guidance.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Pink Stem Borer",
+        "text": "The publication reports pink stem borer incidence in rice–wheat cropping systems, particularly in some zero-tillage fields.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Pink Stem Borer",
+        "text": "Monitor wheat plants for signs of stem borer damage.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Pink Stem Borer",
+        "text": "Follow suitable crop-management practices.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Pink Stem Borer",
+        "text": "Seek local agricultural advice when infestation is observed.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 24,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Ear Cockle",
+        "text": "Ear cockle is identified as an important wheat disease in eastern parts of India, particularly eastern Uttar Pradesh, Bihar and Jharkhand.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Ear Cockle",
+        "text": "Management practices described in the publication:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Ear Cockle",
+        "text": "Use healthy seeds free from galls.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Ear Cockle",
+        "text": "Separate infected seed material using appropriate cleaning methods.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Ear Cockle",
+        "text": "Ensure that seeds are properly cleaned before sowing.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Integrated Pest Management combines different methods to manage crop pests and diseases effectively.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Important practices include:",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Use healthy and disease-resistant varieties.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Follow suitable seed-management practices.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Monitor the crop regularly.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Protect beneficial insects.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Use biological and cultural management methods where suitable.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Crop Protection – Wheat Diseases and Pest Management",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 25,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Integrated Pest Management (IPM)",
+        "text": "Apply chemical control only when necessary and based on current recommendations.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 32,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Harvesting, Threshing and Storage",
+        "text": "Harvesting, threshing and proper storage are important activities in wheat cultivation. Following suitable post-harvest practices helps reduce grain losses and maintain grain quality.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 32,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Harvesting",
+        "text": "- Wheat should be harvested at the appropriate stage of maturity.\n\n- Timely harvesting helps reduce grain losses caused by shattering and lodging.\n\n- Manual harvesting and combine harvesting are commonly used methods.\n\n- Combine harvesters can help complete harvesting quickly.\n\n- The ICAR publication identifies morning as a suitable time for harvesting.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 33,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Threshing",
+        "text": "Threshing is the process of separating wheat grains from harvested ears and straw.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 33,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Threshing",
+        "text": "Important practices:\n\n- In manual harvesting, harvested wheat bundles should be dried before threshing.\n\n- The publication describes drying bundles for approximately 3–4 days before threshing.\n\n- A suitable thresher can be used to separate grains from the harvested crop.\n\n- Proper threshing helps reduce grain loss.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 33,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Grain Drying",
+        "text": "Proper drying is essential before storing wheat grains.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 33,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Grain Drying",
+        "text": "- Dry harvested grains by spreading them on clean drying surfaces.\n\n- Ensure that grains are sufficiently dried before storage.\n\n- The ICAR publication recommends reducing grain moisture to below 12% before storage.\n\n- Protect grains from moisture and contamination during drying.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 33,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Storage Management",
+        "text": "Proper storage protects wheat grains from moisture, insects and other storage-related damage.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 33,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Storage Management",
+        "text": "Important practices:\n\n- Store properly dried grains in clean and suitable storage structures.\n\n- Use appropriate bins or silos.\n\n- Suitable storage options mentioned in the publication include metal bins, Pusa bins, silos and lined bags.\n\n- Keep storage areas clean and dry.\n\n- Regularly inspect stored grains for signs of insect infestation or moisture damage.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 33,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Post-Harvest Loss Prevention",
+        "text": "- Harvest the crop at the appropriate maturity stage.\n\n- Avoid unnecessary delays in harvesting.\n\n- Dry grains properly before storage.\n\n- Use clean and suitable storage containers.\n\n- Monitor stored grains regularly.\n\n- Follow current, approved storage pest-management practices when required.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 0,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Dataset Quality Note",
+        "text": "Source: ICAR – Directorate of Wheat Research (DWR), Karnal, *Wheat Cultivation in India – Pocket Guide*.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 0,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Dataset Quality Note",
+        "text": "Source pages: PDF pages 32–33.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "Wheat",
+        "topic": "Harvesting, Threshing and Storage",
+        "source": "ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide",
+        "source_pdf_page": 0,
+        "region": "India (zone-specific details retained in text)",
+        "section": "Dataset Quality Note",
+        "text": "The publication contains older chemical fumigation recommendations. These have intentionally not been included as instructions. Any storage pest-control treatment must follow current approved regulations and guidance from qualified agricultural authorities.",
+        "include_in_retrieval": false
+    }
+]

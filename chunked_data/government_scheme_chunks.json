@@ -1,0 +1,142 @@
+[
+    {
+        "crop": "All Crops",
+        "topic": "Financial Assistance",
+        "source": "Government of India - PM-KISAN",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PM-KISAN Benefits",
+        "text": "PM-KISAN provides eligible landholding farmer families with financial assistance of 6000 rupees per year in three equal installments of 2000 rupees through Direct Benefit Transfer.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Farmer Eligibility",
+        "source": "Government of India - PM-KISAN",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PM-KISAN Eligibility",
+        "text": "Cultivable landholding is the primary eligibility criterion. Certain higher economic status categories such as income tax payers and specified government employees are excluded under scheme guidelines.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Notified Crops",
+        "topic": "Crop Insurance",
+        "source": "Government of India - PMFBY",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PMFBY Insurance Benefits",
+        "text": "Pradhan Mantri Fasal Bima Yojana provides financial protection against notified crop losses caused by specified natural calamities pests and diseases. Coverage includes eligible prevented sowing localized calamities and specified post-harvest losses.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Notified Crops",
+        "topic": "Insurance Application",
+        "source": "Government of India - PMFBY",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PMFBY Enrollment",
+        "text": "Farmers growing notified crops in notified areas can apply for crop insurance through the official PMFBY portal. Enrollment deadlines and eligibility depend on the crop season and state notification.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Agricultural Credit",
+        "source": "Reserve Bank of India",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "Kisan Credit Card Benefits",
+        "text": "The Kisan Credit Card scheme provides eligible farmers with timely agricultural credit for crop cultivation post harvest expenses produce marketing and other approved agricultural and allied activities.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Irrigation and Water Conservation",
+        "source": "Government of India - Ministry of Jal Shakti",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PMKSY Objectives",
+        "text": "Pradhan Mantri Krishi Sinchayee Yojana aims to improve irrigation access, expand assured irrigation coverage, improve on-farm water-use efficiency and promote sustainable water conservation. It includes irrigation infrastructure and watershed-related components implemented through designated government departments and states.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Agricultural Infrastructure",
+        "source": "Government of India - Press Information Bureau",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "Agriculture Infrastructure Fund Benefits",
+        "text": "Agriculture Infrastructure Fund supports financing for post-harvest management infrastructure and community farming assets. Eligible projects may receive 3 percent annual interest subvention on loans up to Rs. 2 crore, subject to applicable scheme conditions. Credit guarantee support is also available for eligible loans.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Agricultural Credit",
+        "source": "Government of India - myScheme",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "Kisan Credit Card Eligibility",
+        "text": "Eligible individual or joint owner cultivators, tenant farmers, oral lessees, sharecroppers and qualifying farmer SHGs or JLGs may apply for Kisan Credit Card facilities subject to bank assessment and applicable guidelines.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Soil Health Management",
+        "source": "Government of India - National Informatics Centre",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "Soil Health Card Benefits",
+        "text": "The Soil Health Card Scheme provides farmers with information about soil nutrient status and soil-test-based recommendations for fertilizers, bio-fertilizers, organic fertilizers and soil amendments. It supports balanced nutrient management, improved soil health and efficient fertilizer use.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Solar Energy and Irrigation",
+        "source": "Government of India - Ministry of New and Renewable Energy",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PM-KUSUM Scheme Objectives",
+        "text": "PM-KUSUM promotes solar energy in agriculture through decentralized renewable energy plants, standalone solar agricultural pumps and solarisation of existing grid-connected agricultural pumps. The scheme aims to improve energy and water security and reduce dependence on diesel-powered irrigation.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Natural Farming",
+        "source": "Government of India - Press Information Bureau",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "NMNF Objectives and Farmer Support",
+        "text": "The National Mission on Natural Farming promotes nature-based sustainable agricultural practices, on-farm natural bio-inputs, soil health improvement, ecosystem restoration and reduced dependence on externally purchased inputs. The mission provides cluster-based training and farmer guidance. An incentive of Rs. 4000 per acre per year for two years, up to one acre per farmer, is provisioned subject to applicable scheme conditions.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Organic Farming",
+        "source": "Government of India - Press Information Bureau",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PKVY Organic Farming Assistance",
+        "text": "Paramparagat Krishi Vikas Yojana promotes organic farming through cluster-based approaches, organic inputs, certification and marketing support. Assistance of Rs. 31,500 per hectare over three years is provided under scheme guidelines, including Rs. 15,000 per hectare through Direct Benefit Transfer for on-farm and off-farm organic inputs.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "Food Grains and Pulses",
+        "topic": "Food Security and Crop Productivity",
+        "source": "Government of India - Press Information Bureau",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "NFSNM Farmer Support",
+        "text": "The National Food Security and Nutrition Mission supports increased production of rice, wheat, pulses, nutri-cereals and coarse cereals. Assistance is implemented through States and Union Territories and includes demonstrations, certified seed distribution, crop production and protection technologies, integrated nutrient and pest management and farmer training.",
+        "include_in_retrieval": false
+    },
+    {
+        "crop": "All Crops",
+        "topic": "Agricultural Development and Sustainability",
+        "source": "Government of India - Press Information Bureau",
+        "source_pdf_page": null,
+        "region": "India",
+        "section": "PM-RKVY Objectives",
+        "text": "Pradhan Mantri Rashtriya Krishi Vikas Yojana is an umbrella scheme promoting sustainable agriculture and agricultural development. It includes components such as soil health management, rainfed area development, agroforestry, organic farming, agricultural mechanization, micro-irrigation, crop diversification and support for agricultural startups. States have flexibility to implement projects according to local agricultural priorities.",
+        "include_in_retrieval": false
+    }
+]

@@ -1,0 +1,85 @@
+# ==============================================================================
+# Smart Farming Assistant - Milestone 1 .gitignore
+# ==============================================================================
+
+# Virtual Environments
+/vector_env/
+/.venv/
+/env/
+/venv/
+/ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Local Vector Database (ChromaDB persistent files)
+/vector_db/
+*.sqlite3
+
+# Local Neural Network Model Weights & Archives
+/embedding_model/
+*.tar.gz
+*.onnx
+
+# Generated Vector Dumps & Large Intermediate Artifacts
+generated_embeddings.json
+
+# Temporary Folders & Pip Temp Caches
+temp_install/
+pip_temp/
+extracted_text/
+old_scripts/
+
+# OS-generated & Visual Artifacts
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.tmp
+*.log
+rice_page4.png
+
+# Redundant Backups & One-Off Debug/Inspection Scripts
+chunked_data/potato_topic_chunks_backup.json
+check_wheat_topics.py
+inspect_all_wheat_pages.py
+inspect_chunk_files.py
+inspect_wheat.py
+inspect_wheat_chunk_pages.py
+inspect_wheat_duplicates.py
+inspect_wheat_early_pages.py
+inspect_wheat_fertilizer.py
+inspect_wheat_later_pages.py
+inspect_wheat_pages.py
+inspect_wheat_sections.py
+
+
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+
+
+# Firebase Admin SDK credentials and private keys
+.secrets/
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.pem
+
+# Frontend environment and local configuration
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Next.js generated files and dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Local Git repositories must not be nested in this project
+frontend/.git/

@@ -1,0 +1,58 @@
+[
+  {
+    "chunk_id": "GOV_003",
+    "crop": "All Notified Crops",
+    "topic": "Crop Insurance",
+    "region": "India",
+    "section": "PMFBY Insurance Benefits",
+    "content": "Pradhan Mantri Fasal Bima Yojana provides financial protection against notified crop losses caused by specified natural calamities pests and diseases. Coverage includes eligible prevented sowing localized calamities and specified post-harvest losses.",
+    "source": "Government of India - Ministry of Agriculture & Farmers Welfare - 2023 Operational Guidelines of Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "source_url": "https://www.pmfby.gov.in/pdf/Guideline/2023%20Operational%20Guidelines%20of%20Pradhan%20Mantri%20Fasal%20Bima%20Yojana%20-%20(PMFBY).pdf",
+    "verification_date": "15 November 2026",
+    "review_status": "pending_review",
+    "review_notes": "Compared against Ministry of Agriculture & Farmers Welfare 2023 Operational Guidelines of PMFBY (effective Kharif 2023) alongside earlier Revamped Guidelines. Both guidelines corroborate risk coverage across prevented sowing, standing crop losses (natural calamities, pests, diseases), localized perils (hailstorm, landslide, inundation, cloudburst, natural lightning fire on individual farm basis), and post-harvest losses (up to 14 days for cut-and-spread drying). Unresolved issues: Coverage is strictly contingent on seasonal State Government notifications of insurance units and notified crops; 2023 guidelines mandate additional technology integration (WINDS, YESTECH) and dispute resolution protocols not captured in the summary text. Retained as pending_review with retrieval disabled.",
+    "retrieval_enabled": false
+  },
+  {
+    "chunk_id": "GOV_005",
+    "crop": "All Crops",
+    "topic": "Agricultural Credit",
+    "region": "India",
+    "section": "Kisan Credit Card Benefits",
+    "content": "Under the regulatory framework for commercial banks, the Kisan Credit Card scheme provides eligible farmers with timely agricultural credit for crop cultivation post harvest expenses produce marketing and other approved agricultural and allied activities.",
+    "source": "Reserve Bank of India - Reserve Bank of India (Commercial Banks – Kisan Credit Card (KCC) Scheme) Directions, 2026",
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13522&Mode=0",
+    "verification_date": "15 November 2026",
+    "review_status": "pending_review",
+    "review_notes": "Evaluated against Reserve Bank of India (Commercial Banks – Kisan Credit Card (KCC) Scheme) Directions, 2026 (Notification ID 13522). Scope and regulatory boundaries: 1. Institutional scope: This cited document applies specifically to commercial banks; it does not govern Regional Rural Banks (RRBs) or Rural Co-operative Banks (StCBs/DCCBs), which are regulated under separate RBI/NABARD directions (e.g., Reserve Bank of India [Regional Rural Banks – KCC Scheme] Directions and [Rural Co-operative Banks – KCC Scheme] Directions). 2. Effective date: These Directions take effect for loans sanctioned or renewed on or after 1 January 2027 and are not legally effective as of 15 November 2026 (existing Master Circular guidelines govern current lending). 3. Sanction is non-automatic and subject to bank credit appraisal, land verification, and district Scale of Finance. Retained as pending_review with retrieval disabled.",
+    "retrieval_enabled": false
+  },
+  {
+    "chunk_id": "GOV_009",
+    "crop": "All Crops",
+    "topic": "Soil Health Management",
+    "region": "India",
+    "section": "Soil Health Card Benefits",
+    "content": "The Soil Health Card Scheme provides farmers with information about soil nutrient status and soil-test-based recommendations for fertilizers, bio-fertilizers, organic fertilizers and soil amendments. It supports balanced nutrient management, improved soil health and efficient fertilizer use.",
+    "source": "Government of India - Department of Agriculture & Farmers Welfare - Soil Health Card Scheme FAQ",
+    "source_url": "https://soilhealth.dac.gov.in/files/FAQ_Final_English.pdf",
+    "verification_date": "15 November 2026",
+    "review_status": "pending_review",
+    "review_notes": "Verified against Department of Agriculture & Farmers Welfare Soil Health Card Scheme official FAQ document. The FAQ completely supports the chunk text: Questions 1, 2, 3, and 14 explicitly confirm diagnostic testing across 12 parameters (N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC, OC) to provide soil-test-based recommendations for chemical fertilizers, bio-fertilizers, organic fertilizers, and soil amendments for balanced nutrient management. Unresolved issue: Recommendations are site-specific and advisory, requiring farmers to reference their specific card rather than applying generalized doses. Recommended as an approved candidate, but retained as pending_review with retrieval disabled pending explicit user approval.",
+    "retrieval_enabled": false
+  },
+  {
+    "chunk_id": "GOV_013",
+    "crop": "Food Grains and Pulses",
+    "topic": "Food Security and Crop Productivity",
+    "region": "India",
+    "section": "NFSM Farmer Support",
+    "content": "The National Food Security Mission (NFSM) supports increased production of rice, wheat, pulses, nutri-cereals and coarse cereals. Assistance is implemented through States and Union Territories and includes demonstrations, certified seed distribution, crop production and protection technologies, integrated nutrient and pest management and farmer training.",
+    "source": "Government of India - Department of Agriculture, Cooperation and Farmers Welfare - National Food Security Mission (NFSM) Operational Guidelines",
+    "source_url": "https://nfsm.gov.in/Guidelines/NFSM12102018.pdf",
+    "verification_date": "15 November 2026",
+    "review_status": "pending_review",
+    "review_notes": "Evaluated against Department of Agriculture, Cooperation and Farmers Welfare National Food Security Mission (NFSM) Operational Guidelines (NFSM12102018.pdf). Grounding and boundaries: 1. Scheme name is corrected to 'National Food Security Mission (NFSM)' as established by the cited governing guidelines. 2. The retained interventions (cluster frontline demonstrations, certified seed distribution, crop protection technologies, INM, IPM, and farmer training) are directly supported by the 2018 operational framework. 3. Historical district coverage and component outlays in the 2018 document are not presented as current; current operational implementation details are withheld pending updated official documentation. Retained as pending_review with retrieval disabled.",
+    "retrieval_enabled": false
+  }
+]

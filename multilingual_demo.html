@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multilingual Smart Farming Assistant Demo</title>
+<style>
+body {
+    font-family: "Nirmala UI", "Noto Sans", sans-serif;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+    background: #f5f7fa;
+    color: #202938;
+}
+h1 { color: #176b45; }
+pre {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-family: "Nirmala UI", "Noto Sans", sans-serif;
+    font-size: 18px;
+    line-height: 2;
+}
+.status {
+    padding: 12px;
+    background: #e2f5e9;
+    border-radius: 8px;
+}
+</style>
+</head>
+<body>
+<h1>AI-Driven Smart Farming Assistant</h1>
+<h2>Multilingual Answer Generation Test</h2>
+<p class="status">Test exit code: 0</p>
+<pre>=================================================================
+MULTILINGUAL ANSWER GENERATION TEST
+=================================================================
+Initializing multilingual RAG pipeline...
+ChromaDB connected successfully.
+Available records: 189
+
+=================================================================
+TESTING LANGUAGE: en
+=================================================================
+
+Original farmer question:
+How can farmers control weeds in wheat cultivation?
+
+English retrieval question:
+How can farmers control weeds in wheat cultivation?
+
+Detected crop: Wheat
+
+Applying crop filter: Wheat
+
+Retrieved chunks: 5
+
+1. WHEAT_027 | Crop: Wheat | Topic: Weed Management
+
+2. WHEAT_031 | Crop: Wheat | Topic: Weed Management
+
+3. WHEAT_002 | Crop: Wheat | Topic: Agronomic Practices
+
+4. WHEAT_030 | Crop: Wheat | Topic: Weed Management
+
+5. WHEAT_001 | Crop: Wheat | Topic: General Information
+
+RAG context prepared.
+Context chunks: 5
+Context characters: 2297
+Available citations: 5
+
+GENERATED FARMER ANSWER:
+To control weeds in wheat cultivation, farmers can follow these methods:
+
+* Understand that weeds compete with wheat plants for water, nutrients, sunlight, and space, making proper weed management important for healthy growth and better productivity [WHEAT_027].
+* Identify the specific weed species present in your field [WHEAT_031].
+* Use suitable cultural and mechanical weed-control practices [WHEAT_031].
+* Follow locally recommended weed-management methods [WHEAT_031].
+* Monitor your fields regularly to check for weed growth [WHEAT_031].
+* Take steps to prevent the spread of herbicide-resistant weeds [WHEAT_031].
+
+For any potentially harmful agricultural decisions, please consult a qualified agricultural officer or your local Krishi Vigyan Kendra.
+
+### Referenced Sources &amp; Evidence:
+- **[WHEAT_027]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 15)
+- **[WHEAT_031]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_002]** *Wheat - Agronomic Practices*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 11)
+- **[WHEAT_030]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_001]** *Wheat - General Information*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 6)
+
+PASS: Answer generated.
+PASS: Selected language instruction applied.
+PASS: Source citations preserved.
+
+=================================================================
+TESTING LANGUAGE: ta
+=================================================================
+
+Original farmer question:
+கோதுமை சாகுபடியில் களைகளை எவ்வாறு கட்டுப்படுத்தலாம்?
+
+English retrieval question:
+How can weeds be controlled in wheat cultivation?
+
+Detected crop: Wheat
+
+Applying crop filter: Wheat
+
+Retrieved chunks: 5
+
+1. WHEAT_027 | Crop: Wheat | Topic: Weed Management
+
+2. WHEAT_031 | Crop: Wheat | Topic: Weed Management
+
+3. WHEAT_030 | Crop: Wheat | Topic: Weed Management
+
+4. WHEAT_002 | Crop: Wheat | Topic: Agronomic Practices
+
+5. WHEAT_033 | Crop: Wheat | Topic: Weed Management
+
+RAG context prepared.
+Context chunks: 5
+Context characters: 2190
+Available citations: 5
+
+GENERATED FARMER ANSWER:
+கோதுமை சாகுபடியில் களைகள் பயிர்களுடன் சத்துக்கள், நீர், சூரிய ஒளி மற்றும் இடத்திற்காகப் போட்டியிடுகின்றன. ஆரோக்கியமான பயிர் வளர்ச்சிக்கும், மேம்பட்ட உற்பத்தித் திறனுக்கும் முறையான களை மேலாண்மை மிகவும் முக்கியமாகும் [WHEAT_027].
+
+கோதுமை பயிரில் களைகளைக் கட்டுப்படுத்தக் கீழ்க்கண்ட முறைகளைப் பின்பற்றலாம்:
+
+* வயலில் உள்ள களை வகைகளைக் கண்டறிதல் [WHEAT_031].
+* தகுந்த பண்பாட்டு மற்றும் இயந்திர முறையிலான களைக் கட்டுப்பாட்டுப் பழக்கவழக்கங்களைப் பயன்படுத்துதல் [WHEAT_031].
+* அந்தப் பகுதியில் உள்ளூர் அளவில் பரிந்துரைக்கப்படும் களை மேலாண்மை முறைகளைப் பின்பற்றுதல் [WHEAT_031].
+* களை வளர்ச்சியைத் নিয়মিতாகக் கண்காணித்தல் [WHEAT_031].
+* களைக்கொல்லிகளை எதிர்க்கும் திறன் கொண்ட களைகள் பரவுவதைத் தடுத்தல் [WHEAT_031].
+* களை இனங்கள் மற்றும் مقاومة (எதிர்ப்புத் திறன்) சூழ்நிலைக்கு ஏற்ப களை மேலாண்மை முறைகளைத் தேர்ந்தெடுப்பதன் முக்கியத்துவத்தைப் புரிந்து செயல்படுதல் [WHEAT_033].
+
+மேலும், உரமிடுதல் மற்றும் நீர்ப்பாசனம் போன்ற பிற பயிர் மேலாண்மை முறைகளுடன் களை மேலாண்மையும் கோதுமை உற்பத்தியை மேம்படுத்த உதவுகிறது [WHEAT_002].
+
+ஏதேனும் தீர்க்கமான அல்லது சாத்தியமான தீங்கு விளைவிக்கக் கூடிய வேளாண் முடிவுகளை எடுப்பதற்கு முன்பு, தகுதியான வேளாண் அலுவலரையோ அல்லது உள்ளூர் கிரிஷி விஞ்ஞான் கேந்திராவையோ (Krishi Vigyan Kendra) அணுகி ஆலோசனை பெறுமாறு பரிந்துரைக்கப்படுகிறது.
+
+### Referenced Sources &amp; Evidence:
+- **[WHEAT_027]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 15)
+- **[WHEAT_031]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_030]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_002]** *Wheat - Agronomic Practices*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 11)
+- **[WHEAT_033]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+
+PASS: Answer generated.
+PASS: Selected language instruction applied.
+PASS: Source citations preserved.
+
+=================================================================
+TESTING LANGUAGE: hi
+=================================================================
+
+Original farmer question:
+गेहूं की खेती में खरपतवार को कैसे नियंत्रित करें?
+
+English retrieval question:
+How to control weeds in wheat cultivation?
+
+Detected crop: Wheat
+
+Applying crop filter: Wheat
+
+Retrieved chunks: 5
+
+1. WHEAT_027 | Crop: Wheat | Topic: Weed Management
+
+2. WHEAT_031 | Crop: Wheat | Topic: Weed Management
+
+3. WHEAT_030 | Crop: Wheat | Topic: Weed Management
+
+4. WHEAT_002 | Crop: Wheat | Topic: Agronomic Practices
+
+5. WHEAT_033 | Crop: Wheat | Topic: Weed Management
+
+RAG context prepared.
+Context chunks: 5
+Context characters: 2190
+Available citations: 5
+
+GENERATED FARMER ANSWER:
+गेहूं की फसल में खरपतवार को नियंत्रित करने के लिए निम्नलिखित उपाय किए जा सकते हैं:
+
+* खरपतवार गेहूं के पौधों के साथ पोषक तत्वों, पानी, धूप और जगह के लिए प्रतिस्पर्धा करते हैं, इसलिए स्वस्थ फसल विकास और बेहतर पैदावार के लिए उचित खरपतवार प्रबंधन बहुत महत्वपूर्ण है [WHEAT_027]।
+* खेत में मौजूद खरपतवार प्रजातियों की पहचान करें [WHEAT_031]।
+* उपयुक्त संवर्धनात्मक (कल्चरल) और यांत्रिक (मैकेनिकल) खरपतवार नियंत्रण के तरीकों का उपयोग करें [WHEAT_031]।
+* स्थानीय स्तर पर अनुशंसित खरपतवार प्रबंधन विधियों का पालन करें [WHEAT_031]।
+* खरपतवार की वृद्धि के लिए खेतों की नियमित रूप से निगरानी करें [WHEAT_031]।
+* शाकनाशी-प्रतिरोधी (herbicide-resistant) खरपतवारों को फैलने से रोकें [WHEAT_031]।
+* खरपतवार-प्रबंधन के तरीकों का चयन हमेशा खेत में मौजूद खरपतवार प्रजातियों और उनकी प्रतिरोध स्थिति के अनुसार करें [WHEAT_033]।
+* उचित खरपतवार प्रबंधन और अन्य फसल प्रबंधन अभ्यास (जैसे खाद, सिंचाई, फसल की दूरी और फसल अवशेष प्रबंधन) गेहूं की उत्पादकता को सुधारने में मदद करते हैं [WHEAT_002]।
+
+### Referenced Sources &amp; Evidence:
+- **[WHEAT_027]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 15)
+- **[WHEAT_031]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_030]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_002]** *Wheat - Agronomic Practices*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 11)
+- **[WHEAT_033]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+
+PASS: Answer generated.
+PASS: Selected language instruction applied.
+PASS: Source citations preserved.
+
+=================================================================
+TESTING LANGUAGE: kn
+=================================================================
+
+Original farmer question:
+ಗೋಧಿ ಬೆಳೆಯಲ್ಲಿ ಕಳೆಗಳನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸಬಹುದು?
+
+English retrieval question:
+How can weeds be controlled in the wheat crop?
+
+Detected crop: Wheat
+
+Applying crop filter: Wheat
+
+Retrieved chunks: 5
+
+1. WHEAT_027 | Crop: Wheat | Topic: Weed Management
+
+2. WHEAT_030 | Crop: Wheat | Topic: Weed Management
+
+3. WHEAT_031 | Crop: Wheat | Topic: Weed Management
+
+4. WHEAT_002 | Crop: Wheat | Topic: Agronomic Practices
+
+5. WHEAT_033 | Crop: Wheat | Topic: Weed Management
+
+RAG context prepared.
+Context chunks: 5
+Context characters: 2190
+Available citations: 5
+
+GENERATED FARMER ANSWER:
+ಗೋಧಿ ಬೆಳೆಯಲ್ಲಿ ಕಳೆಗಳು ಪೋಷಕಾಂಶಗಳು, ನೀರು, ಸೂರ್ಯನ ಬೆಳಕು ಮತ್ತು ಜಾಗಕ್ಕಾಗಿ ಗೋಧಿ ಸಸ್ಯಗಳೊಂದಿಗೆ ಸ್ಪರ್ಧಿಸುತ್ತವೆ [WHEAT_027]. ಆರೋಗ್ಯಕರ ಬೆಳೆ ಬೆಳವಣಿಗೆಗೆ ಮತ್ತು ಉತ್ತಮ ಉತ್ಪಾದಕತೆಗೆ ಸರಿಯಾದ ಕಳೆ ನಿರ್ವಹಣೆ ಬಹಳ ಮುಖ್ಯ [WHEAT_027, WHEAT_002].
+
+ಗೋಧಿ ಬೆಳೆಯಲ್ಲಿ ಕಳೆಗಳನ್ನು ಈ ಕೆಳಗಿನ ಕ್ರಮಗಳ ಮೂಲಕ ನಿರ್ವಹಿಸಬಹುದು:
+
+- ಹೊಲದಲ್ಲಿರುವ ಕಳೆ ಜಾತಿಗಳನ್ನು ಗುರುತಿಸುವುದು [WHEAT_031].
+- ಸೂಕ್ತವಾದ ಸಾಂಸ್ಕೃತಿಕ ಮತ್ತು ಯಾಂತ್ರಿಕ ಕಳೆ ನಿಯಂತ್ರಣ ಪದ್ಧತಿಗಳನ್ನು ಬಳಸುವುದು [WHEAT_031].
+- ಸ್ಥಳೀಯವಾಗಿ ಶಿಫಾರಸು ಮಾಡಲಾದ ಕಳೆ ನಿರ್ವಹಣಾ ವಿಧಾನಗಳನ್ನು ಅನುಸರಿಸುವುದು [WHEAT_031].
+- ಕಳೆಗಳ ಬೆಳವಣಿಗೆಗಾಗಿ ನಿಯಮಿತವಾಗಿ ಹೊಲವನ್ನು ಗಮನಿಸುವುದು [WHEAT_031].
+- ಕಳೆನಾಶಕ-ನಿರೋಧಕ ಕಳೆಗಳು ಹರಡುವುದನ್ನು ತಡೆಯುವುದು [WHEAT_031].
+- ಕಳೆ ಜಾತಿಗಳು ಮತ್ತು ನಿರೋಧಕ ಪರಿಸ್ಥಿತಿಗೆ ತಕ್ಕಂತೆ ಕಳೆ ನಿರ್ವಹಣಾ ವಿಧಾನಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡುವುದು [WHEAT_033].
+
+### Referenced Sources &amp; Evidence:
+- **[WHEAT_027]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 15)
+- **[WHEAT_030]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_031]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+- **[WHEAT_002]** *Wheat - Agronomic Practices*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 11)
+- **[WHEAT_033]** *Wheat - Weed Management*: ICAR – Directorate of Wheat Research (DWR), Wheat Cultivation in India – Pocket Guide (Page 16)
+
+PASS: Answer generated.
+PASS: Selected language instruction applied.
+PASS: Source citations preserved.
+
+=================================================================
+FINAL MULTILINGUAL ANSWER TEST RESULTS
+=================================================================
+Successful tests: 4
+Total tests: 4
+
+ALL MULTILINGUAL ANSWER TESTS PASSED.
+
+</pre>
+</body>
+</html>

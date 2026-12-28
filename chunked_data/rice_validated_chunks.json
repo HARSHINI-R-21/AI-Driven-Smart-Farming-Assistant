@@ -1,0 +1,72 @@
+[
+  {
+    "chunk_id": "RICE_002",
+    "crop": "Rice",
+    "topic": "Rice Variety Information – CR Dhan 108",
+    "source": "ICAR-CRRI Technology Bulletin No. 259",
+    "source_file": "Rice_Cultivation_ICAR_01.pdf",
+    "language": "English",
+    "region": "CR Dhan 108 bulletin; regional applicability must be checked",
+    "content": "Production Technology of Early Direct Seeded Rice \nCR Dhan 108 \n \n \nL.K. Bose, D. Moharana, N.N. Jambhulkar, K. Chattopadhyay, M.K. Kar, \nS.K. Dash, R.P. Sah, Reshmi Raj K.R., P. Sanghamitra, B.C. Marndi, \nM. Chakraborti, J. Meher, A.K. Mukherjee, P.C. Rath, S.D. Mohapatra, \nA. Poonam, T.B. Bagchi, K. Chakraborty & R. Rana \n \n \n \n \n \n \n \n \n \n \n \nRice variety CR Dhan 108 (IET 29052), developed at ICAR-Central \nRice Research Institute (CRRI), Cuttack, is an early-maturing, semi-\ndwarf variety designed for direct-seeded rice cultivation in rainfed \nupland environments. The development of a resilient variety with \ndrought tolerance is necessitated by prevailing conditions. Integrating \ndrought tolerance with high yield potential presents a significant \nchallenge. This variety was released by the Central Sub-Committee on \n'Crop Standards, Notification and Release of Varieties for Agricultural \nCrops' in 2024 for cultivation in Odisha and Bihar. It shows moderate \ndrought tolerance and exceptional adaptability to water-scarce and \nupland environments. The grain yield ranges from 3 to 4 t/ha under \ndirect-seeded conditions, with timely crop establishment and moderate \nfertilization. It features semi-dwarf plant type, compact panicles with \nmedium slender grains, and matures in 108 to 112 days. The genotype \nhas good hulling and milling quality, white kernels, no grain chalkiness, \nand desirable alkali spreading value. This variety is moderately resistant \nto leaf blast, neck blast, and bacterial blight, tolerant to lodging and \nresponsive to fertilizer application. \nCRRI Technology Bulletin No.259",
+    "retrieval_enabled": false,
+    "review_status": "verification_required",
+    "review_notes": "Official verification: CR Dhan 108 (IET 29052) was released in 2024 for Odisha and Bihar, confirmed by ICAR-NRRI. Moderate drought tolerance is supported by official sources. Yield of 3-4 t/ha in the source bulletin is broadly consistent with ICAR-CRRI's reported 3.2-3.9 t/ha and NRRI's average yield of 3,446 kg/ha. Maturity duration differs across official sources: Bulletin 259 reports 108-112 days, CRRI's varieties list reports 108-110 days, and NRRI Research Bulletin No. 55 reports 110-114 days. Disease-resistance descriptions also differ. Lodging tolerance and fertilizer responsiveness require further corroboration. Preserve original source content and do not use as fully verified farmer-facing guidance until discrepancies are resolved.",
+    "source_page": 1
+  },
+  {
+    "chunk_id": "RICE_003",
+    "crop": "Rice",
+    "topic": "Land Preparation, Seed Treatment and Sowing",
+    "source": "ICAR-CRRI Technology Bulletin No. 259",
+    "source_file": "Rice_Cultivation_ICAR_01.pdf",
+    "language": "English",
+    "region": "CR Dhan 108 bulletin; regional applicability must be checked",
+    "content": "Land preparation \nPrepare the soil to a fine tilth using a moldboard plough or, preferably, \na rotavator. The seeds should be sown in a leveled field. \n \nSeed Treatment \nTo ensure optimal crop yield, it is essential to select high-quality, \nhealthy seeds and discard those of lesser quality. A 20% sodium \nchloride solution can be utilized to facilitate the rejection of lighter \nseeds. This is achieved by dissolving 200 grams of salt in one liter of \nwater, into which the seeds are immersed. Upon stirring the solution, \nseeds that float are removed. For a batch of 5 kilograms of seeds, 10 \nliters of this salt solution should be prepared, and it can be reused 3-4 \ntimes. The seeds that do not float should be thoroughly washed and then \ndried under sunlight for two days before planting. This method \npromotes a robust crop stand in the field, ensuring uniform growth and \nflowering, ultimately leading to increased yield. \n \nSowing time \nSowing should be conducted based on the soil's moisture condition, \nwhich is influenced by the onset of monsoon rains. The optimal period \nfor sowing commences in the second week of June and should ideally \nbe completed by the end of June or the first week of July. \n \nSeeding \nThe sowing of 25-30 kg of seed per hectare should be conducted using \na seed drill behind a bullock-drawn country plough, at a depth of 4-6 \ncm, with a line-to-line spacing of 20 cm to ensure a robust plant stand \nand high yield. In the context of intercropping, it is recommended to \nsow rice with pigeon pea in a 4:1 ratio, maintaining a row-to-row \ndistance of 20 cm. \n \n \n \n \nPACKAGE OF PRACTICES",
+    "retrieval_enabled": false,
+    "review_status": "verification_required",
+    "review_notes": "Official-source comparison: Fine tilth and levelled-field preparation are supported by ICAR direct-seeding guidance. Seed selection using a 20% salt solution is supported by ICAR-CIWA. The stated seed rate of 25-30 kg/ha is within the range of some ICAR direct-seeded rice recommendations, but its exact applicability to CR Dhan 108 requires confirmation. The bulletin sowing depth of 4-6 cm differs from general ICAR guidance commonly reporting approximately 3-4 cm, with some equipment-specific recommendations reporting 1-3 cm. The exact June to early July sowing window and rice:pigeon pea 4:1 intercropping ratio require regional and variety-specific verification. Preserve original bulletin content; do not generalize or publish as universal farmer guidance.",
+    "source_page": 2
+  },
+  {
+    "chunk_id": "RICE_004",
+    "crop": "Rice",
+    "topic": "Fertilizer and Weed Management",
+    "source": "ICAR-CRRI Technology Bulletin No. 259",
+    "source_file": "Rice_Cultivation_ICAR_01.pdf",
+    "language": "English",
+    "region": "CR Dhan 108 bulletin; regional applicability must be checked",
+    "content": "Fertilizer application \nApply nitrogen, phosphorus, and potassium (N:P:K) at a ratio of \n50:30:30 kg/ha. Administer the full amount of phosphorus and \npotassium fertilizers as a basal dose in the furrows prior to sowing. \nDistribute the nitrogen application in three stages: initially, apply 20 \nkg/ha (equivalent to 44 kg urea/ha) following the first weeding, which \noccurs 20 days post-sowing. Subsequently, apply 20 kg/ha in the second \nstage, 35-40 days after seeding. Finally, apply the remaining 20 kg of \nnitrogen fertilizer at the booting or panicle initiation (PI) stage of the \ncrop. \nWeed management \nThe application of the herbicide bispyribac sodium at a rate of \n30 gm/ha is recommended for the management of predominant grasses, \nsedges, and broadleaf weeds in direct-seeded rice. This herbicide is \nclassified as a post-emergence treatment and should be applied 12 days \nafter sowing. It is commercially available under various brand names, \nincluding Nominee Gold, Segard, Cropstar, Longstar, and Longcan. If \nnecessary, a single hand weeding may be conducted 25-30 days \nfollowing rice emergence. In the absence of herbicide application, \nmanual weeding should be performed twice, with the first weeding \noccurring 20-25 days after emergence and the second 40-45 days after \nemergence.",
+    "retrieval_enabled": false,
+    "review_status": "verification_required",
+    "review_notes": "Official-source comparison: The bulletin states N:P:K as 50:30:30 kg/ha, but its three nitrogen split applications of 20 kg/ha each total 60 kg N/ha. ICAR-CRRI general guidance gives 40:20:20 kg/ha for unfavourable rainfed upland rice and 60:30:30 kg/ha for irrigated lowland Kharif rice; these general recommendations do not independently establish the correct CR Dhan 108 dose. The bulletin's bispyribac sodium recommendation of 30 g/ha at 12 days after sowing differs from official PPQS product labels specifying 20-25 g active ingredient/ha and generally 15-25 days after sowing for direct-seeded rice. Formulation quantity must not be confused with active ingredient quantity. Verify the exact product, formulation, current approved label, crop stage and regional recommendation before farmer-facing use. Manual weeding timings also require regional verification. Preserve original bulletin content; do not present these fertilizer or herbicide instructions as verified recommendations.",
+    "source_page": 3
+  },
+  {
+    "chunk_id": "RICE_005A",
+    "crop": "Rice",
+    "topic": "Plant Protection",
+    "source": "ICAR-CRRI Technology Bulletin No. 259",
+    "source_file": "Rice_Cultivation_ICAR_01.pdf",
+    "language": "English",
+    "region": "CR Dhan 108 bulletin; regional applicability must be checked",
+    "content": "Plant protection \nTo effectively manage insect pests and diseases, it is essential to \nimplement regular field surveillance and adopt plant protection \nmeasures as needed. Pesticides should be applied using approximately \n500 L of water per hectare, and maintaining field and bund hygiene is \ncrucial to reducing the incidence of pests and diseases. During the rabi \nseason, the yellow stem borer (YSB) is a significant early-stage pest. It \ncan be managed through root-dip treatment of seedlings in \nchlorpyriphos (2 ml L⁻¹) prior to transplanting, soil application of \ncarbofuran at a rate of 30 kg ha⁻¹ at 30 days after transplanting (DAT), \nor the application of chlorantraniliprole 0.4% GR at 10 kg ha⁻¹ at brood \nemergence. For the management of planthoppers and leaf folders, \nimidacloprid (1 ml L⁻¹) or chlorpyriphos (2 ml L⁻¹) should be applied \nas necessary. In the case of bacterial blight, it is important to ensure \nproper drainage, apply additional potassium at 20 kg ha⁻¹, delay top \ndressing, and spray a mixture of plantomycin (1 g) and copper \noxychloride (3 g) per liter of water.",
+    "retrieval_enabled": false,
+    "review_status": "verification_required",
+    "review_notes": "Official-source verification: Chlorantraniliprole 0.4% GR at 10 kg/ha has PPQS label support for rice yellow stem borer and leaf folder. However, its exact application timing and field conditions must follow the approved product label. Carbofuran is subject to Indian restrictions: formulations other than 3% encapsulated granules with crop labels are restricted from use. The bulletin does not specify the formulation for its 30 kg/ha recommendation, so this instruction must not be presented as actionable advice. Chlorpyriphos root-dip and spray recommendations require verification against current rice-specific product labels and approved application methods. Imidacloprid dosage and rice pest-specific label claims also require verification. Drainage and potassium management for bacterial blight are supported in an ICAR advisory, but the exact Plantomycin and copper oxychloride mixture in this bulletin has not been independently verified. The general water volume of 500 L/ha requires product-specific verification. Preserve original source content, but do not present unverified pesticide or disease-management instructions as current farmer-facing recommendations.",
+    "source_page": 4
+  },
+  {
+    "chunk_id": "RICE_005B",
+    "crop": "Rice",
+    "topic": "Harvesting",
+    "source": "ICAR-CRRI Technology Bulletin No. 259",
+    "source_file": "Rice_Cultivation_ICAR_01.pdf",
+    "language": "English",
+    "region": "CR Dhan 108 bulletin; regional applicability must be checked",
+    "content": "Harvesting \nHarvesting should be conducted when 80-85% of the grains have \nreached maturity. Subsequently, threshing, winnowing, and adequate \ndrying should be performed to achieve a moisture content of 12% for \noptimal seed storage. If proper land preparation, crop management, \nfertilizer application, and pest control are done, one can get a yield of \n40 quintals or more per hectare.",
+    "retrieval_enabled": false,
+    "review_status": "pending_review",
+    "review_notes": "Source transcription verified against ICAR-CRRI Technology Bulletin No. 259, February 2026. Harvesting at 80-85% grain maturity, drying to 12% moisture for seed storage, and the conditional yield statement of 40 quintals or more per hectare are accurately transcribed. Yield is conditional on proper crop management and is not guaranteed. Regional and variety-specific applicability should be checked before farmer-facing use.",
+    "source_page": 4
+  }
+]

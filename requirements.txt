@@ -1,0 +1,28 @@
+# Core Vector Database and Embeddings
+chromadb==1.5.9
+onnxruntime==1.32.0
+
+# Scientific Computing & Data Processing
+numpy==2.5.4
+pydantic==2.14.3
+tokenizers==0.23.3
+tqdm==4.70.1
+
+# HTTP and Telemetry (ChromaDB Dependencies)
+httpx==0.28.1
+requests==2.34.2
+urllib3==2.8.0
+
+
+# FastAPI Backend
+fastapi==0.165.0
+uvicorn==0.54.0
+
+# Gemini AI and Environment Configuration
+google-genai==3.6.1
+python-dotenv==1.2.4
+
+firebase-admin==7.8.0
+slowapi==0.1.10
+sarvamai==0.1.50
+python-multipart==0.0.34

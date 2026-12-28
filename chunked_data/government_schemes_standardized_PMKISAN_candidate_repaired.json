@@ -1,0 +1,702 @@
+[
+  {
+    "scheme_id": "CENTRAL_AGRI_001",
+    "scheme_name": "Kisan Credit Card",
+    "short_name": "KCC",
+    "government_level": "Central",
+    "state": "All India",
+    "ministry": "Not specified in supplied scheme details",
+    "department": null,
+    "category": "Agricultural Credit",
+    "objective": [
+      "To provide adequate and timely credit support to farmers through a single window with flexible and simplified procedures."
+    ],
+    "benefits": [
+      "Short-term credit for crop cultivation",
+      "Post-harvest expenses",
+      "Produce marketing loans",
+      "Farmer household consumption requirements",
+      "Working capital for maintenance of farm assets and allied agricultural activities",
+      "Investment credit for agriculture and allied activities",
+      "Supplied portal text describes 2% interest subvention and 3% prompt repayment incentive, resulting in a stated effective interest rate of 4% per annum, subject to applicable conditions."
+    ],
+    "eligibility": [
+      "Individual or joint owner cultivators",
+      "Tenant farmers",
+      "Oral lessees",
+      "Sharecroppers",
+      "Eligible Self Help Groups of farmers",
+      "Eligible Joint Liability Groups of farmers"
+    ],
+    "application_process": {
+      "online": [
+        "Visit the website of the bank through which the farmer wishes to apply.",
+        "Select the Kisan Credit Card option.",
+        "Open the application page and fill in the required details.",
+        "Submit the application and note the application reference number.",
+        "The bank may contact eligible applicants for further processing."
+      ],
+      "offline": [],
+      "general": [],
+      "notes": [
+        "The supplied text does not provide detailed offline application steps."
+      ]
+    },
+    "official_source_name": "myScheme - Government of India",
+    "official_source_url": "https://www.myscheme.gov.in/",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "Detailed information copied from the myScheme scheme page by the project developer. Verify current interest benefits, lending conditions, loan limits and applicable bank guidelines using official sources before chatbot integration."
+    ],
+    "additional_details": {
+      "credit_limit_details": "The credit limit is calculated using the crop scale of finance, cultivated area, post-harvest and household requirements, farm asset maintenance expenses, insurance and applicable term-loan requirements. The scheme describes a five-year limit with provisions for annual cost escalation and investment credit. Actual limits are determined by the implementing bank.",
+      "documents_required": [
+  "Application form",
+  "Two passport-size photographs",
+  "Identity proof such as Aadhaar card, driving licence, voter ID or passport",
+  "Address proof",
+  "Landholding proof certified by revenue authorities",
+  "Cropping pattern and cultivated acreage",
+  "Applicable security documents for higher loan limits",
+  "Other documents as required by the sanctioning bank"
+],
+      "application_url": null,
+      "scheme_page_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "CENTRAL_AGRI_002",
+    "scheme_name": "Pradhan Mantri Kisan Samman Nidhi",
+    "short_name": "PM-KISAN",
+    "government_level": "Central",
+    "state": "All India",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "department": "Department of Agriculture and Farmers Welfare (DA&FW)",
+    "category": "Farmer Income Support",
+    "objective": [
+      "To supplement the financial needs of landholding farmers' families for agricultural inputs and domestic requirements."
+    ],
+    "benefits": [
+      "Financial assistance of Rs. 6000 per year per eligible farmer family.",
+      "Three equal instalments of Rs. 2000 each.",
+      "Payments are made every four months through Direct Benefit Transfer into eligible beneficiaries' bank accounts."
+    ],
+    "eligibility": [
+      "Eligible landholding farmer families owning cultivable land as recorded in the land records of the concerned State or Union Territory, irrespective of landholding size, subject to scheme conditions and exclusions.",
+      "For PM-KISAN purposes, a farmer family comprises husband, wife and minor children.",
+      "Beneficiary identification and land ownership are determined using the applicable State/UT land records.",
+      "The eligibility cut-off date for land ownership is 01-02-2019. A transfer of cultivable land after this date due to inheritance following the death of the landowner is permitted, subject to the other scheme conditions and exclusions. A transferee receiving land after this date through sale, partition, gift or similar transfer is not eligible on the basis of that transferred land. The transferor family may also become ineligible if it retains no cultivable land after the transfer. State/UT land-record verification is required."
+    ],
+    "application_process": {
+      "online": [
+        "Open the official PM-KISAN portal and select New Farmer Registration.",
+        "Enter the required Aadhaar number, mobile number and State details in the registration form.",
+        "Complete Aadhaar authentication through the portal and provide the required consent.",
+        "Enter the farmer and landholding details requested by the registration form, ensuring that they match the applicable State/UT land records.",
+        "Provide the required bank account details and other mandatory information requested by the portal.",
+        "Submit the registration form and retain the registration details for future reference.",
+        "The submitted registration is subject to verification by the concerned State/UT authorities and the State Nodal Officer before beneficiary data is processed for payment.",
+        "Complete mandatory e-KYC through an available method: OTP-based authentication using an Aadhaar-linked active mobile number through supported official channels; biometric authentication through CSC VLE logins, the PM-KISAN mobile application or State-authorised user logins; or face authentication through the PM-KISAN mobile application. Follow the latest instructions displayed by the official portal or authorised service channel.",
+        "Use the Know Your Status facility on the official portal to check registration and payment status."
+      ],
+      "offline": [
+        "Farmers may seek assistance from the concerned State/UT agriculture or revenue authorities for beneficiary identification, land-record verification and registration-related issues. Authorised Common Service Centres (CSCs) may also provide assistance with farmer registration and related PM-KISAN services.",
+        "Farmers may use biometric e-KYC through CSC VLE logins, the PM-KISAN mobile application or State-authorised user logins, subject to the availability and instructions of the authorised channel. CSCs and other authorised service centres may provide assistance where available.",
+        "Eligible farmers whose names are missing from beneficiary records may approach the appropriate district-level grievance redressal mechanism or concerned State/UT authorities."
+      ],
+      "general": [
+        "Beneficiary identification and verification are the responsibility of the concerned State/UT Government.",
+        "The information and documents required for registration or verification may depend on the applicable State/UT procedures and portal requirements.",
+        "e-KYC is mandatory for registered PM-KISAN beneficiaries."
+      ],
+      "notes": [
+        "The official New Farmer Registration form requires Aadhaar authentication before proceeding.",
+        "Do not assume that every applicant must upload all land, Aadhaar and bank documents through the online form; follow the current portal instructions and State/UT verification requirements.",
+        "The registration process and e-KYC are related but distinct activities. Completion of registration alone does not establish final eligibility or guarantee payment.",
+        "The exact offline registration procedure may vary by State/UT and should be confirmed with the concerned authorities.",
+        "After registration, State/UT eligibility verification, Aadhaar and bank validation, PFMS processing and DBT payment are distinct stages. Registration or e-KYC completion alone does not guarantee payment."
+      ]
+    },
+    "official_source_name": "PM-KISAN Official Portal - Department of Agriculture and Farmers Welfare",
+    "official_source_url": "https://pmkisan.gov.in/",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "Detailed information copied from the myScheme scheme page by the project developer. The exclusions are summarized from the supplied text and must be checked against current official PM-KISAN guidelines before chatbot integration.",
+      "The official PM-KISAN portal and New Farmer Registration endpoint have been identified. No separate dedicated scheme-detail URL has been confirmed, so scheme_page_url remains null. The original myScheme collection source is retained for provenance. Verification remains pending.",
+      "The Union Cabinet approved continuation of PM-KISAN for FY 2026-27 through FY 2030-31 on 31 July 2026, with an approved outlay of Rs. 3.15 lakh crore. This continuation approval does not by itself confirm that all operational guidelines, eligibility conditions or payment procedures remain unchanged; current official instructions must be checked before beneficiary guidance is provided.",
+      "Financial-year verification: Official PIB information reviewed for FY 2026-27 reaffirms Rs. 6,000 annual assistance per eligible farmer family in three Rs. 2,000 instalments, with payments every four months as described in the official FAQ. Cabinet continuation approval covers FY 2026-27 through FY 2030-31 with an approved outlay of Rs. 3.15 lakh crore. The reported FY 2026-27 budget allocation of Rs. 60,000 crore is a government budget allocation, not an additional beneficiary entitlement. Continuation and budget allocation do not establish that every operational guideline remains unchanged."
+    ],
+    "additional_details": {
+      "exclusions": [
+        "All institutional landholders.",
+        "Farmer families in which one or more members are former or present holders of constitutional posts.",
+        "Farmer families in which one or more members are former or present Ministers or State Ministers; Members of the Lok Sabha or Rajya Sabha; members of State Legislative Assemblies or Legislative Councils; Mayors of Municipal Corporations; or Chairpersons of District Panchayats.",
+        "Farmer families in which one or more members are serving or retired officers or employees of Central or State Government Ministries, Offices, Departments or their field units; Central or State Public Sector Enterprises; attached offices or autonomous institutions under Government; or regular employees of local bodies. Multi Tasking Staff, Class IV and Group D employees are excluded from this category.",
+        "Farmer families in which one or more members are superannuated or retired pensioners receiving a monthly pension of Rs. 10,000 or more. Multi Tasking Staff, Class IV and Group D employees are excluded from this category.",
+        "Persons who paid income tax in the last assessment year.",
+        "Practising professionals such as doctors, engineers, lawyers, chartered accountants and architects who are registered with professional bodies and actively carrying out their profession.",
+        "For new beneficiaries being uploaded to the PM-KISAN portal, landholding farmer families who are Non-Resident Indians (NRIs) under the Income-tax Act, 1961, are excluded from benefits."
+      ],
+      "documents_required": [
+  "Aadhaar number and Aadhaar authentication details are required for identity authentication during New Farmer Registration. Do not assume that uploading a separate Aadhaar card copy is universally required.",
+  "The current New Farmer Registration form requests a mobile number. Distinguish this registration-form field from the broader beneficiary database requirements; do not describe a mobile number as a universal mandatory supporting document.",
+  "Farmer and landholding details must correspond with the applicable State/UT land records. State/UT authorities use these records for beneficiary identification and eligibility verification. Supporting land documents may be requested where required by the concerned authorities.",
+  "Bank account details, including account number and IFSC or applicable bank identification details, are required for benefit transfer through Direct Benefit Transfer.",
+  "Additional supporting documents may be requested by the official portal or concerned State/UT verification authorities for specific verification, correction or exceptional cases. Do not imply that every applicant must upload all supporting documents."
+],
+      "application_url": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+      "scheme_page_url": null,
+      "collected_on": "2026-12-07",
+      "revised_guidelines_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+      "revised_faq_url": "https://www.fw.pmkisan.gov.in/Documents/RevisedFAQ.pdf",
+      "ekyc_instructions_url": "https://pmkisan.gov.in/Documents/Note-on-Modes-and-processes-of-ekyc-13th-Nov-English.pdf",
+      "beneficiary_status_url": "https://pmkisan.gov.in/BeneficiaryStatus_New.aspx",
+      "grievance_url": "https://pmkisan.gov.in/Grievance.aspx"
+    }
+  },
+  {
+    "scheme_id": "TN_AGRI_001",
+    "scheme_name": "Agroforestry under PM-RKVY",
+    "short_name": "Agroforestry",
+    "government_level": "State implementation",
+    "state": "Tamil Nadu",
+    "ministry": "Tamil Nadu Department of Agriculture and Farmers Welfare",
+    "department": null,
+    "category": "Agroforestry",
+    "objective": [
+      "Not available in supplied scheme details."
+    ],
+    "benefits": [
+      "Free distribution of tree saplings with 100% subsidy.",
+      "The supplied portal text states Rs.20 per sapling."
+    ],
+    "eligibility": [
+      "Not available in supplied scheme details."
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [],
+      "notes": [
+        "Not available in supplied scheme details."
+      ]
+    },
+    "official_source_name": "Tamil Nadu Agriculture Department - Agrisnet",
+    "official_source_url": "https://tnagrisnet.tn.gov.in/home/schemes/en?dept=M",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "The funding arrangement and relationship with PM-RKVY require verification. Preserve the supplied subsidy wording; do not assume Rs.20 is the full sapling cost."
+    ],
+    "additional_details": {
+      "financial_year": "2026-2027",
+      "documents_required": [],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "TN_AGRI_002",
+    "scheme_name": "Chief Minister's Mannuyir Kaathu Mannuyir Kaappom Scheme - Green Manure Seeds",
+    "short_name": "CMMKMKS",
+    "government_level": "State",
+    "state": "Tamil Nadu",
+    "ministry": "Tamil Nadu Department of Agriculture and Farmers Welfare",
+    "department": null,
+    "category": "Green Manure",
+    "objective": [
+      "Green manure seed distribution."
+    ],
+    "benefits": [
+      "Subsidy of Rs.70 per kg or 50% of actual cost, whichever is lower."
+    ],
+    "eligibility": [
+      "Farmers of all districts except Chennai, Nilgiris, Coimbatore and Kanyakumari."
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [],
+      "notes": [
+        "Not available in supplied scheme details."
+      ]
+    },
+    "official_source_name": "Tamil Nadu Agriculture Department - Agrisnet",
+    "official_source_url": "https://tnagrisnet.tn.gov.in/home/schemes/en?dept=M",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "Scheme details copied from the 2026-27 portal listing. Verify the current subsidy and district conditions."
+    ],
+    "additional_details": {
+      "financial_year": "2026-2027",
+      "documents_required": [
+        "Aadhaar Card",
+        "Chitta",
+        "Adangal"
+      ],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "TN_AGRI_003",
+    "scheme_name": "Kuruvai Special Package Scheme for Delta Districts",
+    "short_name": "Kuruvai Delta Package",
+    "government_level": "State",
+    "state": "Tamil Nadu",
+    "ministry": "Tamil Nadu Department of Agriculture and Farmers Welfare",
+    "department": null,
+    "category": "Paddy Cultivation Support",
+    "objective": [
+      "Incentives for paddy machine planting or Direct Seeded Rice, micronutrient mixture and liquid bio-fertilizer distribution."
+    ],
+    "benefits": [
+      "Paddy machine planting or Direct Seeded Rice: 100% backend subsidy at Rs.4000 per acre.",
+      "Paddy micronutrient mixture: 50% subsidy or Rs.147.60 per acre, whichever is less.",
+      "Liquid bio-fertilizers: 50% subsidy or Rs.60 per acre, whichever is less.",
+      "Paddy seed varieties more than 10 years old: 50% of cost or Rs.10 per kg, whichever is less.",
+      "Paddy seed varieties less than 10 years old: 50% of cost or Rs.20 per kg, whichever is less.",
+      "Production incentive for certified seed varieties less than 10 years old: Rs.8 per kg."
+    ],
+    "eligibility": [
+      "Farmers in Thanjavur",
+      "Thiruvarur",
+      "Cuddalore",
+      "Nagapattinam",
+      "Mayiladuthurai",
+      "Trichy",
+      "Ariyalur"
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [],
+      "notes": [
+        "Not available in supplied scheme details."
+      ]
+    },
+    "official_source_name": "Tamil Nadu Agriculture Department - Agrisnet",
+    "official_source_url": "https://tnagrisnet.tn.gov.in/home/schemes/en?dept=M",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "The supplied description for the certified seed production incentive was truncated. The Rs.8 per kg amount was supplied separately. Verify the complete component description and conditions."
+    ],
+    "additional_details": {
+      "financial_year": "2026-2027",
+      "documents_required": [
+        "Aadhaar Card",
+        "Chitta",
+        "Adangal"
+      ],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "TN_AGRI_004",
+    "scheme_name": "Special Package Scheme for Paddy Cultivation in Kar, Kuruvai and Sornavari Seasons in Non-Delta Districts",
+    "short_name": "Non-Delta Paddy Package",
+    "government_level": "State",
+    "state": "Tamil Nadu",
+    "ministry": "Tamil Nadu Department of Agriculture and Farmers Welfare",
+    "department": null,
+    "category": "Paddy Cultivation Support",
+    "objective": [
+      "Support for paddy machine planting or Direct Seeded Rice, micronutrient mixture, liquid bio-fertilizers and seed distribution."
+    ],
+    "benefits": [
+      "Paddy machine planting or Direct Seeded Rice: 100% backend subsidy at Rs.4000 per acre.",
+      "Paddy micronutrient mixture: 50% subsidy or Rs.147.60 per acre, whichever is less.",
+      "Liquid bio-fertilizers: 50% subsidy or Rs.60 per acre, whichever is less.",
+      "Paddy seed varieties more than 10 years old: 50% of cost or Rs.10 per kg, whichever is less.",
+      "Paddy seed varieties less than 10 years old: 50% of cost or Rs.20 per kg, whichever is less."
+    ],
+    "eligibility": [
+      "Thiruvannamalai",
+      "Ramanathapuram",
+      "Villupuram",
+      "Tiruvallur",
+      "Pudukottai",
+      "Sivagangai",
+      "Kallakurichi",
+      "Chengalpattu",
+      "Madurai",
+      "Kancheepuram",
+      "Ranipet",
+      "Tirunelveli",
+      "Tenkasi",
+      "Erode",
+      "Virudhunagar",
+      "Krishnagiri",
+      "Salem",
+      "Dharmapuri",
+      "Thoothukudi",
+      "Karur",
+      "Theni",
+      "Dindigul",
+      "Kanyakumari",
+      "Tiruppur",
+      "Namakkal",
+      "Vellore",
+      "Tirupathur",
+      "Perambalur",
+      "Coimbatore"
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [],
+      "notes": [
+        "Not available in supplied scheme details."
+      ]
+    },
+    "official_source_name": "Tamil Nadu Agriculture Department - Agrisnet",
+    "official_source_url": "https://tnagrisnet.tn.gov.in/home/schemes/en?dept=M",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "Only five benefit components were supplied for this record. The Rs.8 per kg production incentive from the Delta scheme has intentionally not been copied here."
+    ],
+    "additional_details": {
+      "financial_year": "2026-2027",
+      "documents_required": [
+        "Aadhaar Card",
+        "Chitta",
+        "Adangal"
+      ],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "TN_AGRI_005",
+    "scheme_name": "Nel Jeyaraman Traditional Paddy Varieties Conservation Mission",
+    "short_name": "Nel Jeyaraman Mission",
+    "government_level": "State",
+    "state": "Tamil Nadu",
+    "ministry": "Tamil Nadu Department of Agriculture and Farmers Welfare",
+    "department": null,
+    "category": "Traditional Paddy Seed Conservation",
+    "objective": [
+      "Conservation and distribution of traditional paddy varieties."
+    ],
+    "benefits": [
+      "50% subsidy, restricted to Rs.35 per kg.",
+      "20 kg per acre per farmer.",
+      "Maximum eligible area: 1 acre per farmer."
+    ],
+    "eligibility": [
+      "Farmer-level quantity and area conditions are specified in the supplied details. Other eligibility conditions are not available."
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [],
+      "notes": [
+        "Not available in supplied scheme details."
+      ]
+    },
+    "official_source_name": "Tamil Nadu Agriculture Department - Agrisnet",
+    "official_source_url": "https://tnagrisnet.tn.gov.in/home/schemes/en?dept=M",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "The supplied component is distribution of TFLs traditional paddy varieties. The abbreviation TFLs has not been expanded because the source explanation was not supplied."
+    ],
+    "additional_details": {
+      "financial_year": "2026-2027",
+      "scheme_category": "State Agricultural Development Schemes (SADS)",
+      "documents_required": [],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "TN_AGRI_006",
+    "scheme_name": "Special Scheme for Paddy Seed Production and Distribution Subsidy",
+    "short_name": "Paddy Seed Production and Distribution",
+    "government_level": "State",
+    "state": "Tamil Nadu",
+    "ministry": "Tamil Nadu Department of Agriculture and Farmers Welfare",
+    "department": null,
+    "category": "Paddy Seed Production and Distribution",
+    "objective": [
+      "Support for paddy seed distribution and certified seed production."
+    ],
+    "benefits": [
+      "Distribution of paddy varieties more than 10 years old: 50% of cost or Rs.10 per kg, whichever is less.",
+      "Distribution of paddy varieties less than 10 years old: 50% of cost or Rs.20 per kg, whichever is less.",
+      "Production incentive for paddy certified seed production: Seed farmers only. Amount not available in supplied details."
+    ],
+    "eligibility": [
+      "Seed farmers only for the certified seed production incentive. Other eligibility details are not available."
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [],
+      "notes": [
+        "Not available in supplied scheme details."
+      ]
+    },
+    "official_source_name": "Tamil Nadu Agriculture Department - Agrisnet",
+    "official_source_url": "https://tnagrisnet.tn.gov.in/home/schemes/en?dept=M",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "The amount for the certified seed production incentive was not supplied. Do not infer an amount from the Delta Kuruvai scheme."
+    ],
+    "additional_details": {
+      "financial_year": "2026-2027",
+      "documents_required": [],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "CENTRAL_AGRI_004",
+    "scheme_name": "RKVY Soil Health and Fertility - Soil Health Card",
+    "short_name": null,
+    "government_level": "Central",
+    "state": "All India",
+    "ministry": null,
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "category": null,
+    "objective": [
+      "Promote soil-test-based nutrient management and provide farmers with soil health information and fertilizer recommendations."
+    ],
+    "benefits": [
+      "Soil Health Card reports soil status for 12 parameters: N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC and OC.",
+      "Provides fertilizer recommendations and required soil amendments.",
+      "Promotes access to soil testing and timely soil analysis.",
+      "Helps farmers optimize fertilizer use and reduce input costs.",
+      "Soil sampling, testing and generation of SHC are listed at Rs. 300 per card: Rs. 40 for soil collection, Rs. 150 for testing and chemicals, and Rs. 110 for awareness."
+    ],
+    "eligibility": [
+      "Applicable to all farmers in India."
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [
+        "Farmer approaches a District Agriculture Officer or Block Agriculture Officer.",
+        "The officer checks whether the district or village is covered under the State Annual Action Plan.",
+        "An agent collects farmer and land details, geo-tags the land and collects a soil sample.",
+        "The soil sample is tested and a Soil Health report is generated.",
+        "The report provides soil results and recommendations for suitable crops and fertilizer use.",
+        "Farmers can download the Soil Health Card from the SHC portal or use the SMS link received on their mobile."
+      ],
+      "notes": []
+    },
+    "official_source_name": "myScheme",
+    "official_source_url": "https://www.myscheme.gov.in/",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "Verify the Rs. 300 rate and whether it is a programme cost or a farmer charge.",
+      "Verify the current scheme components and State Annual Action Plan process from official Soil Health Card or Agriculture Ministry sources.",
+      "The source describes 12 soil parameters; preserve the source's abbreviation Bo until its official expansion is confirmed."
+    ],
+    "additional_details": {
+      "financial_year": "Not specified in source",
+      "documents_required": [
+        "Documents may vary by state; consult the relevant authorities."
+      ],
+      "exclusions": [],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "RAJ_AGRI_001",
+    "scheme_name": "Solar Power Pump Project (Component B) - PM-KUSUM",
+    "short_name": null,
+    "government_level": "State implementation of Centrally Sponsored Scheme",
+    "state": "Rajasthan",
+    "ministry": null,
+    "department": "Horticulture Department, Government of Rajasthan",
+    "category": null,
+    "objective": [
+      "Provide standalone solar-powered irrigation pumps to eligible farmers for agricultural and horticultural purposes, particularly farmers without agricultural electricity connections."
+    ],
+    "benefits": [
+      "Standalone solar irrigation pumps supported up to 7.5 HP.",
+      "The source states a subsidy of up to 60% of the total installation cost: 30% Central Government and 30% State Government.",
+      "The remaining 40% is to be borne by the farmer.",
+      "Up to 30% of the farmer's share may be available as a bank loan.",
+      "For a 10 HP pump, subsidy is limited to 7.5 HP capacity."
+    ],
+    "eligibility": [
+      "Applicant must be a farmer.",
+      "Applicant must not have an agricultural electricity connection.",
+      "Applicant must depend on diesel pumps or other irrigation sources.",
+      "Applicant must use drip, mini sprinkler, micro sprinkler or sprinkler irrigation systems.",
+      "High-tech horticulture methods such as greenhouse, shade net house or low tunnels may be applicable.",
+      "An existing irrigation water source must be recorded in Jamabandi or revenue records.",
+      "An affidavit may be required when irrigation is done using diesel pumps.",
+      "Water storage structures such as a farm pond, diggi or water tank may be required when there is no electricity connection.",
+      "Applicants from dark-zone or black-zone areas may also apply.",
+      "An existing electricity connection application must be surrendered with consent, where applicable.",
+      "Preference is given to small and marginal farmers."
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [
+        "Apply online through the Raj Kisan Sathi Portal.",
+        "Selection is based on the priority of online application submission.",
+        "Eligible applicants are shortlisted and approved for installation."
+      ],
+      "notes": []
+    },
+    "official_source_name": "myScheme",
+    "official_source_url": "https://www.myscheme.gov.in/",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "The source describes the overall scheme funding ratio as 50% Central Government and 50% State Government, but separately describes the pump subsidy as 30% Central Government and 30% State Government. Verify both statements from official Rajasthan and PM-KUSUM documents.",
+      "Verify current Rajasthan eligibility conditions, pump capacity, subsidy rates and application availability.",
+      "The source mentions Jawaharlal Nehru National Solar Mission; verify the stated implementation linkage before using it."
+    ],
+    "additional_details": {
+      "financial_year": "Not specified in source",
+      "documents_required": [
+        "Aadhaar Card",
+        "Jamabandi copy with irrigation source certificate",
+        "Jan Aadhaar Card or Bhamashah Card",
+        "Farmer affidavit or self-declaration for irrigation source"
+      ],
+      "exclusions": [
+        "Applicants who already have an agricultural electricity connection.",
+        "Applicants who have previously availed subsidy under a solar pump scheme."
+      ],
+      "application_url": null,
+      "collected_on": "2026-12-07"
+    }
+  },
+  {
+    "scheme_id": "CENTRAL_AGRI_003",
+    "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "short_name": null,
+    "government_level": "Central",
+    "state": "All India",
+    "ministry": null,
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "category": null,
+    "objective": [
+      "Provide financial assistance to farmers suffering crop damage or loss due to unforeseen events.",
+      "Stabilize farmers' income and ensure continuity in farming.",
+      "Encourage modern and innovative agricultural practices.",
+      "Promote crop diversification and protect farmers against production risks."
+    ],
+    "benefits": [
+      "Maximum farmer premium for Kharif food grain and oilseed crops: 2% of sum insured or actuarial rate, whichever is less.",
+      "Maximum farmer premium for Rabi food grain and oilseed crops: 1.5% of sum insured or actuarial rate, whichever is less.",
+      "Maximum farmer premium for annual commercial and horticultural crops: 5% of sum insured or actuarial rate, whichever is less.",
+      "The normal premium subsidy is the difference between the actuarial premium and the farmer's payable premium.",
+      "Under the 2020 revamped operational guidelines, the normal premium subsidy is shared equally by the Centre and States/UTs, except the North Eastern Region, where the sharing ratio is 90:10.",
+      "States and UTs may provide additional premium subsidy from their own budgets.",
+      "The scheme covers specified crop losses due to natural disasters, pests and diseases, subject to notified conditions."
+    ],
+    "eligibility": [
+      "Farmers, including tenant farmers and sharecroppers, growing notified crops in notified areas may be covered.",
+      "Farmers must have an insurable interest in the insured crop.",
+      "Farmers must provide valid land ownership or applicable tenancy/sharecropping documents.",
+      "The crop and area must be notified for the relevant season by the concerned State or UT.",
+      "Farmers must apply within the deadline notified for the relevant crop, season and State or UT."
+    ],
+    "application_process": {
+      "online": [],
+      "offline": [],
+      "general": [
+        "Farmers can apply online, offline or through Common Service Centres (CSCs).",
+        "For online self-application, visit the PMFBY website and select Farmer Corner.",
+        "New users can select Guest Farmer and complete the registration form.",
+        "Existing users can select Login for Farmer.",
+        "Enter the registered mobile number, captcha and OTP to access the farmer application form.",
+        "Complete the application form and upload the required documents.",
+        "Preview and check the application before submitting it.",
+        "Choose Pay Later or Make Payment, as applicable.",
+        "After successful payment, the payment receipt can be printed.",
+        "Application status can be tracked using the Application Status option on the PMFBY website.",
+        "The source also describes application through CSCs and offline channels."
+      ],
+      "notes": []
+    },
+    "official_source_name": "myScheme",
+    "official_source_url": "https://www.myscheme.gov.in/",
+    "verification_status": "pending_verification",
+    "retrieval_enabled": false,
+    "verification_notes": [
+      "Premium rates and the 50:50 normal subsidy-sharing arrangement are described in the official PMFBY operational guidelines.",
+      "The 2020 revamped guidelines describe a 90:10 Centre-State subsidy-sharing ratio for the North Eastern Region.",
+      "Additional premium subsidy may be provided by State or UT governments.",
+      "Application deadlines must be checked in the latest crop-season notification for the relevant State or UT.",
+      "The 25% prevented-sowing indemnity limit and 14-day post-harvest coverage are subject to scheme conditions.",
+      "Do not promise that all claims will be processed within two months of harvest.",
+      "Verify current operational guidelines and State notifications before providing farmer-specific eligibility or claim advice."
+    ],
+    "additional_details": {
+      "financial_year": "Not specified in source",
+      "launch_date": "18 February 2016",
+      "risks_covered": [
+        {
+          "category": "Yield losses in standing crops",
+          "details": [
+            "Natural fire and lightning",
+            "Storm, hailstorm and tornado",
+            "Flood, inundation and landslide",
+            "Pests and diseases",
+            "Drought"
+          ]
+        },
+        {
+          "category": "Prevented sowing",
+          "details": [
+            "The source describes coverage when adverse weather conditions prevent most insured farmers in a notified area from sowing or planting.",
+            "Indemnity claims may be up to a maximum of 25% of the sum insured, subject to scheme conditions."
+          ]
+        },
+        {
+          "category": "Post-harvest losses",
+          "details": [
+            "Individual-farm coverage for up to 14 days after harvesting.",
+            "Applies to crops stored in cut-and-spread condition when affected by specified events such as cyclones or cyclonic rains."
+          ]
+        },
+        {
+          "category": "Localised calamities",
+          "details": [
+            "Individual-farm coverage for specified localised risks such as hailstorms, landslides and inundation affecting isolated farms in notified areas."
+          ]
+        }
+      ],
+      "exclusions": [
+        "War and kindred perils.",
+        "Nuclear risks.",
+        "Riots.",
+        "Malicious damage.",
+        "Theft.",
+        "Acts of enmity.",
+        "Damage caused by grazing or destruction by domestic or wild animals.",
+        "For post-harvest coverage, crops already bundled and heaped at a place before threshing.",
+        "Other preventable risks."
+      ],
+      "documents_required": [
+        "Passport-sized photograph",
+        "Passbook",
+        "Identity proof: Aadhaar Card, PAN Card, Voter ID, photo bank passbook, Kisan Photo Book or NREGA Job Card",
+        "Address proof: Aadhaar Card, PAN Card, Voter ID, electricity bill or photo bank passbook",
+        "Land records as per State Records of Right (RoR), Land Possession Certificate (LPC) or other applicable agreements and contracts",
+        "Declaration about the crop sown or intended to be sown"
+      ],
+      "application_url": "https://pmfby.gov.in/farmerLogin",
+      "collected_on": "2026-12-07"
+    }
+  }
+]

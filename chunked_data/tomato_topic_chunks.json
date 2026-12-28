@@ -1,0 +1,312 @@
+[
+    {
+        "crop": "Tomato",
+        "topic": "Irrigation and Water Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 91,
+        "region": "Himachal Pradesh",
+        "section": 1,
+        "text": "Drip irrigation with mulching should be used for better crop management and conservation of water.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 91,
+        "region": "Himachal Pradesh",
+        "section": 1,
+        "text": "In the Kharif tomato production system, nursery raising may be started in June and transplanting should be completed by July.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Physiological Disorder Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 91,
+        "region": "Himachal Pradesh",
+        "section": 1,
+        "text": "In areas where blossom-end rot is a problem, the source recommends calcium chloride foliar application.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Disease and Pest Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 91,
+        "region": "Himachal Pradesh",
+        "section": 1,
+        "text": "The source also describes chemical treatments for early blight, buckeye rot, fruit rot and fruit borer.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Seed Treatment and Planting\n- The source describes seed treatment using Imidacloprid, Thiram, Trichoderma viride or Azospirillum.\n- Transplanting and direct sowing methods are mentioned.\n- Spacing: 75 × 45 cm under irrigated conditions and 90 × 90 cm under rainfed conditions.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Intercropping and Border Crops",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Intercropping\n- Marigold, onion and Bt cotton are mentioned as intercrops.\n- Hybrid maize or sorghum may be used as border crops.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Irrigation and Water Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Irrigation\n- Red soil: once every 5–7 days.\n- Black soil: once every 15–17 days.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Weed Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Weed Management\n- Pendimethalin is mentioned as a pre-emergence weed-management option.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Integrated Pest and Disease Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Diseases and Pest Management\n- Diseases mentioned: anthracnose, powdery mildew, Alternaria leaf spot and murda complex.\n- Pests mentioned: thrips, mites and whiteflies.\n- Integrated pest management and sticky traps are described.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Varieties",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Recommended Varieties\n- Arka Rakshak\n- Arka Samrat\n- Arka Abhijith\n- Arka Vardhan\n- Arka Vikas",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Sowing Seasons\n- June–July\n- October–November\n- January–February",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nutrient Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 132,
+        "region": "Not specified in extracted text",
+        "section": 2,
+        "text": "Nutrient Management\n- The source provides separate NPK recommendations for hybrids and varieties. Refer to the original advisory for the stated quantities and local applicability.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Fruit Quality Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 152,
+        "region": "Not specified in extracted text",
+        "section": 3,
+        "text": "Fruit Cracking Management\n- The source mentions borax application at the fruit-setting stage to prevent fruit cracking.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Disease Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 152,
+        "region": "Not specified in extracted text",
+        "section": 3,
+        "text": "Disease Management\n- Early blight and fruit rot are identified as tomato diseases.\n- The source describes copper oxychloride and Metalaxyl + Mancozeb treatments.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Pest Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 152,
+        "region": "Not specified in extracted text",
+        "section": 3,
+        "text": "Pest Management\n- Fruit and shoot borers are mentioned as pests affecting tomato and other vegetable crops.\n- Biological control agents and pheromone traps are included in the advisory.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 152,
+        "region": "Not specified in extracted text",
+        "section": 3,
+        "text": "Transplanting\n- Transplant 25–30-day-old tomato seedlings.\n- The source mentions seedling treatment before transplanting.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Varieties",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 152,
+        "region": "Not specified in extracted text",
+        "section": 3,
+        "text": "Variety Selection\n- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended in the source.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 198,
+        "region": "Not specified in extracted text",
+        "section": 4,
+        "text": "Transplanting\n- Transplant seedlings at the 4–5 leaf stage.\n- The source mentions May–June as the transplanting period when soil moisture is adequate.\n- Irrigate immediately after transplanting.\n- Carry out regular weeding, gap filling and removal of diseased plants.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery Preparation",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 198,
+        "region": "Not specified in extracted text",
+        "section": 4,
+        "text": "Nursery Preparation\n- Raise seedlings on elevated nursery beds or in pro-trays to reduce damping-off risk.\n- Use disease-resistant, high-yielding varieties.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Varieties",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 198,
+        "region": "Not specified in extracted text",
+        "section": 4,
+        "text": "Recommended Varieties\n- Arka Rakshak\n- Arka Samrat",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Crop Maintenance",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 198,
+        "region": "Not specified in extracted text",
+        "section": 4,
+        "text": "Crop Maintenance\n- Polyhouse cultivation is suggested during peak monsoon to protect tomato plants from rain damage.\n- Perform manual weeding and earthing up.\n- Provide staking at 25–30 days after transplanting.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Disease Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 198,
+        "region": "Not specified in extracted text",
+        "section": 4,
+        "text": "Disease Management\n- Downy mildew management includes avoiding overhead irrigation and improving air circulation through wider spacing.\n- The source also describes fungicide-based management options.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Varieties",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 267,
+        "region": "Tripura",
+        "section": 5,
+        "text": "Recommended Hybrid Varieties\n- Arka Abhed\n- Arka Samrat\n- Arka Rakshak",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 267,
+        "region": "Tripura",
+        "section": 5,
+        "text": "Nursery Preparation\n- Raise the nursery during May–June.\n- Prepare the nursery bed by the first week of May.\n- Mix well-rotted farmyard manure or compost into the soil.\n- Sow seeds thinly in furrows.\n- Maintain approximately 2.5 cm spacing between seeds.\n- Cover seeds with a thin layer of sand mixed with well-dried farmyard manure.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nursery and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 267,
+        "region": "Tripura",
+        "section": 5,
+        "text": "Transplanting\n- Prepare planting pits before transplanting.\n- Transplant seedlings when they are 21–30 days old.\n- The source mentions transplanting during the second or third week of June.\n- Spacing: 75 × 30 cm.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Nutrient Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 267,
+        "region": "Tripura",
+        "section": 5,
+        "text": "Nutrient Management\n- The source describes basal application of farmyard manure, phosphorus and potassium.\n- Nitrogen is applied partly during transplanting and the remainder as top dressing.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Irrigation and Water Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 267,
+        "region": "Tripura",
+        "section": 5,
+        "text": "Irrigation\n- The source recommends 4 cm of water every 18–20 days through surface irrigation.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Weed Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 267,
+        "region": "Tripura",
+        "section": 5,
+        "text": "Weed Management\n- The source describes pre-emergence weed management followed by mechanical weeding at 40 days after planting.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Disease Management",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 267,
+        "region": "Tripura",
+        "section": 5,
+        "text": "Disease Management\n- Late blight, bacterial wilt and fungal wilt are mentioned.\n- The source describes chemical treatments for disease management; these require verification before farmer-facing use.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Variety Selection and Transplanting",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 59,
+        "region": "Chhattisgarh",
+        "section": 6,
+        "text": "Seedling and Transplanting Management:\n- Transplant 25–30-day-old tomato seedlings.\n- The source mentions treating seedlings before transplanting.\n- Wilt-resistant varieties such as Arka Samrat or grafted tomato plants are recommended.",
+        "include_in_retrieval": true
+    },
+    {
+        "crop": "Tomato",
+        "topic": "Editorial Safety Note",
+        "source": "ICAR Kharif Agro-Advisory 2025",
+        "source_pdf_page": 59,
+        "region": "Chhattisgarh",
+        "section": 6,
+        "text": "Note:\nThe original advisory includes chemical seedling-treatment\nand pest-management details. Verify current approved\nrecommendations before presenting these to farmers.",
+        "include_in_retrieval": false
+    }
+]

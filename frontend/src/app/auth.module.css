@@ -1,0 +1,341 @@
+
+.authPage {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(340px, 0.85fr) minmax(480px, 1.15fr);
+  background: #f7faf7;
+  font-family: "DM Sans", "Manrope", Arial, sans-serif;
+}
+
+.brandPanel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 52px clamp(30px, 5vw, 76px);
+  color: #fff;
+  background: linear-gradient(145deg, #174f32, #237a45 68%, #398b50);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.brandIcon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.16);
+  font-size: 26px;
+}
+
+.brandContent {
+  position: relative;
+  z-index: 1;
+  max-width: 480px;
+  margin: 55px 0;
+}
+
+.brandEyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #d6f1d9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brandHeading {
+  margin: 0 0 18px;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.16;
+  letter-spacing: -1.5px;
+}
+
+.brandDescription {
+  max-width: 420px;
+  color: #e0eee3;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.farmArt {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(270px, 75%);
+  aspect-ratio: 1;
+  margin: 35px auto 0;
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.18), rgba(255,255,255,0.025) 68%);
+  box-shadow: 0 0 0 24px rgba(255,255,255,0.035), 0 0 0 48px rgba(255,255,255,0.025);
+  font-size: clamp(76px, 10vw, 112px);
+}
+
+.brandFooter {
+  color: #d6e9da;
+  font-size: 13px;
+}
+
+.formPanel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 42px clamp(24px, 6vw, 90px);
+  background: #fff;
+}
+
+.formContent {
+  width: 100%;
+  max-width: 440px;
+}
+
+.languageRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 38px;
+}
+
+.formTitle {
+  margin: 0 0 10px;
+  color: #174f32;
+  font-size: clamp(29px, 3vw, 36px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.formWelcome {
+  margin: 0 0 32px;
+  color: #718078;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldLabel {
+  margin: 0 0 8px;
+  color: #294b37;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fieldInput {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 49px;
+  margin-bottom: 19px;
+  padding: 12px 15px;
+  border: 1px solid #dce6de;
+  border-radius: 10px;
+  outline: none;
+  background: #fbfdfb;
+  color: #20372a;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.fieldInput:focus {
+  border-color: #398b50;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(35,122,69,0.12);
+}
+
+.fieldInput::placeholder {
+  color: #a0ada4;
+}
+
+.primaryButton {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 5px;
+  border: 0;
+  border-radius: 10px;
+  background: #237a45;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.primaryButton:hover:not(:disabled) {
+  background: #174f32;
+  transform: translateY(-1px);
+}
+
+.primaryButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.errorMessage {
+  margin: 0 0 15px;
+  color: #c0392b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.dividerText {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 23px 0;
+  color: #8b988f;
+  font-size: 13px;
+}
+
+.dividerText::before,
+.dividerText::after {
+  flex: 1;
+  height: 1px;
+  background: #e7ece8;
+  content: "";
+}
+
+.googleButton {
+  width: 100%;
+  min-height: 49px;
+  border: 1px solid #dce6de;
+  border-radius: 10px;
+  background: #fff;
+  color: #34483a;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.googleButton:hover:not(:disabled) {
+  border-color: #9dbda5;
+  background: #f8fbf8;
+}
+
+.googleButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.switchText {
+  margin: 27px 0 0;
+  color: #758078;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.switchLink {
+  color: #237a45;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.switchLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+  .authPage {
+    grid-template-columns: 1fr;
+  }
+
+  .brandPanel {
+    min-height: 245px;
+    padding: 25px 28px;
+  }
+
+  .brandContent {
+    margin: 30px 0 10px;
+  }
+
+  .brandHeading {
+    max-width: 520px;
+    font-size: 30px;
+  }
+
+  .brandDescription {
+    font-size: 14px;
+  }
+
+  .farmArt {
+    position: absolute;
+    right: 35px;
+    bottom: 30px;
+    width: 125px;
+    margin: 0;
+    font-size: 58px;
+    opacity: 0.75;
+  }
+
+  .brandFooter {
+    display: none;
+  }
+
+  .formPanel {
+    padding: 38px 25px 55px;
+  }
+
+  .languageRow {
+    margin-bottom: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brandPanel {
+    min-height: 215px;
+    padding: 22px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .brandIcon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brandContent {
+    margin-top: 24px;
+  }
+
+  .brandHeading {
+    max-width: 270px;
+    font-size: 26px;
+  }
+
+  .brandDescription {
+    max-width: 260px;
+    font-size: 13px;
+  }
+
+  .farmArt {
+    right: 18px;
+    bottom: 28px;
+    width: 88px;
+    font-size: 42px;
+  }
+
+  .formPanel {
+    padding: 30px 22px 42px;
+  }
+
+  .formTitle {
+    font-size: 29px;
+  }
+}
