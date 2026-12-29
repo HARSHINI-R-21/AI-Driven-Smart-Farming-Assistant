@@ -1,7 +1,7 @@
 # Smart Farming Assistant — Milestone 1: Agricultural Knowledge Base & Vector Database
 
 ## Overview
-This repository contains the completed implementation of **Milestone 1** for the **AI-Driven Smart Farming Assistant**. The goal of this milestone is to build a reliable, domain-specific agricultural knowledge retrieval engine using modern vector search technologies.
+This repository contains the completed implementation of the **AI-Driven Smart Farming Assistant**. The goal of this milestone is to build a reliable, domain-specific agricultural knowledge retrieval engine using modern vector search technologies.
 
 The system processes verified agricultural cultivation guidelines, extracts topic-aligned text chunks, transforms them into high-dimensional semantic embeddings using a localized ONNX model, and stores them in a persistent vector database configured with cosine similarity search.
 
